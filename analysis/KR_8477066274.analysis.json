@@ -1008,6 +1008,7 @@
     "티모(적)"
    ],
    "alliesNear": [
+    "릴리아(아군)",
     "렐(아군)"
    ],
    "enemiesNear": [
@@ -1156,27 +1157,28 @@
     "티모(적)"
    ],
    "alliesNear": [
-    "피들스틱(아군)",
-    "릴리아(아군)"
+    "릴리아(아군)",
+    "렐(아군)"
    ],
    "enemiesNear": [
     "제이스(적)",
-    "티모(적)"
+    "빅토르(적)",
+    "케이틀린(적)"
    ],
    "roams": [
     {
      "who": "제이스(적)",
      "role": "탑",
-     "minuteMark": "16:00",
-     "wasAt": "탑 라인",
-     "distance": 653
+     "minuteMark": "15:45",
+     "wasAt": "우리 위쪽 정글",
+     "distance": 1813
     },
     {
      "who": "빅토르(적)",
      "role": "미드",
-     "minuteMark": "16:00",
-     "wasAt": "바텀 라인",
-     "distance": 13384
+     "minuteMark": "15:45",
+     "wasAt": "아래쪽 강가(드래곤 쪽)",
+     "distance": 13345
     }
    ],
    "damage": [
@@ -1331,8 +1333,14 @@
    "zone": "바텀 라인",
    "killer": "케이틀린(적)",
    "assists": [],
-   "alliesNear": [],
+   "alliesNear": [
+    "릴리아(아군)",
+    "트위스티드 페이트(아군)"
+   ],
    "enemiesNear": [
+    "제이스(적)",
+    "빅토르(적)",
+    "케이틀린(적)",
     "티모(적)"
    ],
    "roams": [],
@@ -1786,14 +1794,14 @@
    "name": "대지 드래곤",
    "ours": false,
    "iWasDead": false,
-   "myDistance30sBefore": 7832
+   "myDistance30sBefore": 4780
   },
   {
    "t": "16:21",
    "name": "마법공학 드래곤",
    "ours": false,
    "iWasDead": true,
-   "myDistance30sBefore": 5833
+   "myDistance30sBefore": 4809
   },
   {
    "t": "16:54",
@@ -1807,49 +1815,49 @@
    "name": "바다 드래곤",
    "ours": true,
    "iWasDead": false,
-   "myDistance30sBefore": 5325
+   "myDistance30sBefore": 4747
   },
   {
    "t": "27:17",
    "name": "바론",
    "ours": true,
    "iWasDead": false,
-   "myDistance30sBefore": 634
+   "myDistance30sBefore": 4351
   },
   {
    "t": "27:51",
    "name": "바다 드래곤",
    "ours": true,
    "iWasDead": false,
-   "myDistance30sBefore": 7779
+   "myDistance30sBefore": 6516
   },
   {
    "t": "33:09",
    "name": "바다 드래곤",
    "ours": false,
    "iWasDead": true,
-   "myDistance30sBefore": 4098
+   "myDistance30sBefore": 4096
   },
   {
    "t": "34:14",
    "name": "바론",
    "ours": true,
    "iWasDead": false,
-   "myDistance30sBefore": 2924
+   "myDistance30sBefore": 4856
   },
   {
    "t": "38:27",
    "name": "바다 드래곤",
    "ours": true,
    "iWasDead": false,
-   "myDistance30sBefore": 1063
+   "myDistance30sBefore": 1337
   },
   {
    "t": "41:42",
    "name": "바론",
    "ours": true,
    "iWasDead": false,
-   "myDistance30sBefore": 7715
+   "myDistance30sBefore": 4775
   }
  ],
  "buildings": [
@@ -2381,19 +2389,33 @@
    "13": true,
    "14": false
   },
-  "supportBotShare": null,
+  "supportBotShare": {
+   "2~3": 0.75,
+   "3~4": 0.57,
+   "4~5": 0.75,
+   "5~6": 0.0,
+   "6~7": 0.88,
+   "7~8": 0.85,
+   "8~9": 0.43,
+   "9~10": 1.0,
+   "10~11": 0.67,
+   "11~12": 0.97,
+   "12~13": 0.75,
+   "13~14": 0.3
+  },
   "supportShareMin": 0.5,
   "csWithSupport": {
-   "me": 21,
-   "opp": 15
+   "me": 61,
+   "opp": 84
   },
   "csWithoutSupport": {
-   "me": 57,
-   "opp": 87
+   "me": 17,
+   "opp": 18
   },
   "supportAwayRanges": [
-   "2~9분",
-   "11~14분"
+   "5~6분",
+   "8~9분",
+   "13~14분"
   ],
   "botAdcKills": {
    "opp": 3,
@@ -2420,7 +2442,7 @@
    ]
   }
  },
- "positionSource": "minute",
+ "positionSource": "replay",
  "benchmark": {
   "available": true,
   "games": 71,
