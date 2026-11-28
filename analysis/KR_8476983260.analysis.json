@@ -829,11 +829,10 @@
     "노틸러스(적)"
    ],
    "alliesNear": [
-    "올라프(아군)",
-    "자르반 4세(아군)",
     "블리츠크랭크(아군)"
    ],
    "enemiesNear": [
+    "그레이브즈(적)",
     "아우렐리온 솔(적)",
     "노틸러스(적)"
    ],
@@ -841,16 +840,16 @@
     {
      "who": "그레이브즈(적)",
      "role": "정글",
-     "minuteMark": "16:00",
+     "minuteMark": "16:07",
      "wasAt": "위쪽 강가(바론 쪽)",
-     "distance": 3986
+     "distance": 4129
     },
     {
      "who": "아우렐리온 솔(적)",
      "role": "미드",
-     "minuteMark": "16:00",
+     "minuteMark": "16:07",
      "wasAt": "미드 라인",
-     "distance": 618
+     "distance": 800
     }
    ],
    "damage": [
@@ -1154,7 +1153,7 @@
    "name": "화학공학 드래곤",
    "ours": true,
    "iWasDead": false,
-   "myDistance30sBefore": 10934
+   "myDistance30sBefore": 3109
   },
   {
    "t": "9:21",
@@ -1182,7 +1181,7 @@
    "name": "마법공학 드래곤",
    "ours": true,
    "iWasDead": false,
-   "myDistance30sBefore": 1797
+   "myDistance30sBefore": 2228
   },
   {
    "t": "16:12",
@@ -1196,35 +1195,35 @@
    "name": "바다 드래곤",
    "ours": true,
    "iWasDead": false,
-   "myDistance30sBefore": 1496
+   "myDistance30sBefore": 1376
   },
   {
    "t": "21:58",
    "name": "바론",
    "ours": true,
    "iWasDead": false,
-   "myDistance30sBefore": 1982
+   "myDistance30sBefore": 1813
   },
   {
    "t": "25:03",
    "name": "바다 드래곤",
    "ours": true,
    "iWasDead": false,
-   "myDistance30sBefore": 742
+   "myDistance30sBefore": 1151
   },
   {
    "t": "28:10",
    "name": "바론",
    "ours": true,
    "iWasDead": false,
-   "myDistance30sBefore": 544
+   "myDistance30sBefore": 1400
   },
   {
    "t": "31:17",
    "name": "장로 드래곤",
    "ours": true,
    "iWasDead": false,
-   "myDistance30sBefore": 1514
+   "myDistance30sBefore": 3478
   }
  ],
  "buildings": [
@@ -1651,20 +1650,34 @@
    "13": true,
    "14": true
   },
-  "supportBotShare": null,
+  "supportBotShare": {
+   "2~3": 0.77,
+   "3~4": 0.43,
+   "4~5": 0.77,
+   "5~6": 0.82,
+   "6~7": 0.17,
+   "7~8": 1.0,
+   "8~9": 0.43,
+   "9~10": 0.03,
+   "10~11": 0.32,
+   "11~12": 0.6,
+   "12~13": 0.32,
+   "13~14": 1.0
+  },
   "supportShareMin": 0.5,
   "csWithSupport": {
-   "me": 18,
-   "opp": 22
+   "me": 50,
+   "opp": 43
   },
   "csWithoutSupport": {
-   "me": 77,
-   "opp": 61
+   "me": 45,
+   "opp": 40
   },
   "supportAwayRanges": [
-   "2~7분",
-   "8~10분",
-   "11~13분"
+   "3~4분",
+   "6~7분",
+   "8~11분",
+   "12~13분"
   ],
   "botAdcKills": {
    "opp": 3,
@@ -1686,7 +1699,7 @@
    "myDeaths": []
   }
  },
- "positionSource": "minute",
+ "positionSource": "replay",
  "benchmark": {
   "available": true,
   "games": 101,
