@@ -809,8 +809,13 @@
    "assists": [
     "스몰더(적)"
    ],
-   "alliesNear": [],
-   "enemiesNear": [],
+   "alliesNear": [
+    "모르가나(아군)"
+   ],
+   "enemiesNear": [
+    "스몰더(적)",
+    "애쉬(적)"
+   ],
    "roams": [],
    "damage": [
     [
@@ -948,23 +953,28 @@
     "바이(적)"
    ],
    "alliesNear": [
-    "그레이브즈(아군)"
+    "모르가나(아군)"
    ],
-   "enemiesNear": [],
+   "enemiesNear": [
+    "말파이트(적)",
+    "바이(적)",
+    "오리아나(적)",
+    "애쉬(적)"
+   ],
    "roams": [
     {
      "who": "말파이트(적)",
      "role": "탑",
      "minuteMark": "17:00",
      "wasAt": "블루팀 본진",
-     "distance": 9449
+     "distance": 9637
     },
     {
      "who": "바이(적)",
      "role": "정글",
      "minuteMark": "17:00",
      "wasAt": "위쪽 강가(바론 쪽)",
-     "distance": 670
+     "distance": 701
     }
    ],
    "damage": [
@@ -1107,11 +1117,15 @@
     "스몰더(적)"
    ],
    "alliesNear": [
+    "요네(아군)",
     "그레이브즈(아군)",
+    "제드(아군)",
     "모르가나(아군)"
    ],
    "enemiesNear": [
+    "말파이트(적)",
     "바이(적)",
+    "오리아나(적)",
     "스몰더(적)",
     "애쉬(적)"
    ],
@@ -1119,16 +1133,16 @@
     {
      "who": "오리아나(적)",
      "role": "미드",
-     "minuteMark": "21:00",
-     "wasAt": "미드 라인",
-     "distance": 4139
+     "minuteMark": "20:54",
+     "wasAt": "블루팀 본진",
+     "distance": 7148
     },
     {
      "who": "말파이트(적)",
      "role": "탑",
-     "minuteMark": "21:00",
+     "minuteMark": "20:54",
      "wasAt": "탑 라인",
-     "distance": 3780
+     "distance": 3981
     }
    ],
    "damage": [
@@ -1278,8 +1292,12 @@
    "assists": [
     "스몰더(적)"
    ],
-   "alliesNear": [],
+   "alliesNear": [
+    "요네(아군)",
+    "그레이브즈(아군)"
+   ],
    "enemiesNear": [
+    "스몰더(적)",
     "애쉬(적)"
    ],
    "roams": [],
@@ -1424,6 +1442,7 @@
     "오리아나(적)"
    ],
    "alliesNear": [
+    "요네(아군)",
     "제드(아군)"
    ],
    "enemiesNear": [
@@ -1436,9 +1455,9 @@
     {
      "who": "오리아나(적)",
      "role": "미드",
-     "minuteMark": "28:00",
-     "wasAt": "미드 라인",
-     "distance": 7022
+     "minuteMark": "28:26",
+     "wasAt": "위쪽 강가(바론 쪽)",
+     "distance": 2262
     }
    ],
    "damage": [
@@ -1648,7 +1667,7 @@
    "name": "마법공학 드래곤",
    "ours": true,
    "iWasDead": false,
-   "myDistance30sBefore": 2002
+   "myDistance30sBefore": 3289
   },
   {
    "t": "8:12",
@@ -1676,14 +1695,14 @@
    "name": "바람 드래곤",
    "ours": false,
    "iWasDead": false,
-   "myDistance30sBefore": 2398
+   "myDistance30sBefore": 1822
   },
   {
    "t": "16:50",
    "name": "화학공학 드래곤",
    "ours": true,
    "iWasDead": false,
-   "myDistance30sBefore": 8965
+   "myDistance30sBefore": 3668
   },
   {
    "t": "17:21",
@@ -1697,28 +1716,28 @@
    "name": "화학공학 드래곤",
    "ours": false,
    "iWasDead": false,
-   "myDistance30sBefore": 6549
+   "myDistance30sBefore": null
   },
   {
    "t": "22:54",
    "name": "바론",
    "ours": true,
    "iWasDead": false,
-   "myDistance30sBefore": 1934
+   "myDistance30sBefore": 3924
   },
   {
    "t": "27:25",
    "name": "화학공학 드래곤",
    "ours": false,
    "iWasDead": false,
-   "myDistance30sBefore": 5355
+   "myDistance30sBefore": 5839
   },
   {
    "t": "29:31",
    "name": "바론",
    "ours": false,
    "iWasDead": true,
-   "myDistance30sBefore": 2536
+   "myDistance30sBefore": 2534
   }
  ],
  "buildings": [
@@ -2146,19 +2165,33 @@
    "13": false,
    "14": false
   },
-  "supportBotShare": null,
+  "supportBotShare": {
+   "2~3": 0.68,
+   "3~4": 0.97,
+   "4~5": 0.7,
+   "5~6": 1.0,
+   "6~7": 0.07,
+   "7~8": 1.0,
+   "8~9": 0.68,
+   "9~10": 0.0,
+   "10~11": 0.1,
+   "11~12": 0.82,
+   "12~13": 0.83,
+   "13~14": 0.0
+  },
   "supportShareMin": 0.5,
   "csWithSupport": {
-   "me": 37,
-   "opp": 19
+   "me": 73,
+   "opp": 45
   },
   "csWithoutSupport": {
-   "me": 76,
-   "opp": 55
+   "me": 40,
+   "opp": 29
   },
   "supportAwayRanges": [
-   "3~5분",
-   "8~14분"
+   "6~7분",
+   "9~11분",
+   "13~14분"
   ],
   "botAdcKills": {
    "opp": 3,
@@ -2185,7 +2218,7 @@
    ]
   }
  },
- "positionSource": "minute",
+ "positionSource": "replay",
  "benchmark": {
   "available": true,
   "games": 101,

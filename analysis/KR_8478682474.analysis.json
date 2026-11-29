@@ -971,19 +971,19 @@
    ],
    "alliesNear": [
     "자크(아군)",
-    "이렐리아(아군)",
-    "룰루(아군)"
+    "이렐리아(아군)"
    ],
    "enemiesNear": [
+    "제드(적)",
     "조이(적)"
    ],
    "roams": [
     {
      "who": "제드(적)",
      "role": "미드",
-     "minuteMark": "12:00",
+     "minuteMark": "12:04",
      "wasAt": "상대 아래쪽 정글",
-     "distance": 1181
+     "distance": 1736
     }
    ],
    "damage": [
@@ -1116,15 +1116,20 @@
    "zone": "탑 라인",
    "killer": "티모(적)",
    "assists": [],
-   "alliesNear": [],
-   "enemiesNear": [],
+   "alliesNear": [
+    "룰루(아군)"
+   ],
+   "enemiesNear": [
+    "티모(적)",
+    "조이(적)"
+   ],
    "roams": [
     {
      "who": "티모(적)",
      "role": "탑",
-     "minuteMark": "19:00",
-     "wasAt": "위쪽 강가(바론 쪽)",
-     "distance": 3281
+     "minuteMark": "18:43",
+     "wasAt": "우리 위쪽 정글",
+     "distance": 3930
     }
    ],
    "damage": [
@@ -1251,7 +1256,9 @@
     "아펠리오스(적)",
     "조이(적)"
    ],
-   "alliesNear": [],
+   "alliesNear": [
+    "룰루(아군)"
+   ],
    "enemiesNear": [
     "티모(적)",
     "아펠리오스(적)",
@@ -1261,9 +1268,9 @@
     {
      "who": "티모(적)",
      "role": "탑",
-     "minuteMark": "20:00",
-     "wasAt": "우리 위쪽 정글",
-     "distance": 5180
+     "minuteMark": "20:22",
+     "wasAt": "상대 위쪽 정글",
+     "distance": 4212
     }
    ],
    "damage": [
@@ -1516,7 +1523,7 @@
    "name": "화학공학 드래곤",
    "ours": false,
    "iWasDead": false,
-   "myDistance30sBefore": 2432
+   "myDistance30sBefore": 2317
   },
   {
    "t": "8:15",
@@ -1544,14 +1551,14 @@
    "name": "바다 드래곤",
    "ours": true,
    "iWasDead": false,
-   "myDistance30sBefore": 1702
+   "myDistance30sBefore": 1595
   },
   {
    "t": "17:56",
    "name": "마법공학 드래곤",
    "ours": true,
    "iWasDead": false,
-   "myDistance30sBefore": 7464
+   "myDistance30sBefore": 2639
   },
   {
    "t": "18:36",
@@ -1565,21 +1572,21 @@
    "name": "마법공학 드래곤",
    "ours": true,
    "iWasDead": false,
-   "myDistance30sBefore": 1412
+   "myDistance30sBefore": 1729
   },
   {
    "t": "27:33",
    "name": "바론",
    "ours": false,
    "iWasDead": false,
-   "myDistance30sBefore": 3329
+   "myDistance30sBefore": 3143
   },
   {
    "t": "29:00",
    "name": "마법공학 드래곤",
    "ours": true,
    "iWasDead": false,
-   "myDistance30sBefore": 5445
+   "myDistance30sBefore": 7531
   }
  ],
  "buildings": [
@@ -2006,7 +2013,20 @@
    "13": true,
    "14": true
   },
-  "supportBotShare": null,
+  "supportBotShare": {
+   "2~3": 1.0,
+   "3~4": 1.0,
+   "4~5": 0.5,
+   "5~6": 1.0,
+   "6~7": 0.67,
+   "7~8": 1.0,
+   "8~9": 1.0,
+   "9~10": 0.63,
+   "10~11": 0.5,
+   "11~12": 1.0,
+   "12~13": 0.6,
+   "13~14": 1.0
+  },
   "supportShareMin": 0.5,
   "csWithSupport": {
    "me": 97,
@@ -2038,7 +2058,7 @@
    ]
   }
  },
- "positionSource": "minute",
+ "positionSource": "replay",
  "benchmark": {
   "available": true,
   "games": 101,
