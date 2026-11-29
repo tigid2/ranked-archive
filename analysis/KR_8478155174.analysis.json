@@ -701,17 +701,20 @@
    "assists": [
     "케이틀린(적)"
    ],
-   "alliesNear": [],
+   "alliesNear": [
+    "쓰레쉬(아군)"
+   ],
    "enemiesNear": [
-    "모르가나(적)"
+    "니달리(적)",
+    "케이틀린(적)"
    ],
    "roams": [
     {
      "who": "니달리(적)",
      "role": "정글",
-     "minuteMark": "10:00",
+     "minuteMark": "10:02",
      "wasAt": "블루팀 본진",
-     "distance": 10338
+     "distance": 9400
     }
    ],
    "damage": [
@@ -952,7 +955,7 @@
    "name": "마법공학 드래곤",
    "ours": false,
    "iWasDead": false,
-   "myDistance30sBefore": 3774
+   "myDistance30sBefore": 3904
   },
   {
    "t": "8:40",
@@ -980,7 +983,7 @@
    "name": "화염 드래곤",
    "ours": false,
    "iWasDead": false,
-   "myDistance30sBefore": 3504
+   "myDistance30sBefore": 3364
   },
   {
    "t": "17:13",
@@ -994,21 +997,21 @@
    "name": "화학공학 드래곤",
    "ours": true,
    "iWasDead": false,
-   "myDistance30sBefore": 2194
+   "myDistance30sBefore": 3681
   },
   {
    "t": "22:24",
    "name": "바론",
    "ours": true,
    "iWasDead": false,
-   "myDistance30sBefore": 1927
+   "myDistance30sBefore": 4096
   },
   {
    "t": "23:29",
    "name": "화학공학 드래곤",
    "ours": true,
    "iWasDead": false,
-   "myDistance30sBefore": 5305
+   "myDistance30sBefore": 5886
   }
  ],
  "buildings": [
@@ -1356,17 +1359,32 @@
    "13": true,
    "14": true
   },
-  "supportBotShare": null,
+  "supportBotShare": {
+   "2~3": 0.68,
+   "3~4": 1.0,
+   "4~5": 1.0,
+   "5~6": 1.0,
+   "6~7": 0.6,
+   "7~8": 1.0,
+   "8~9": 0.3,
+   "9~10": 1.0,
+   "10~11": 1.0,
+   "11~12": 0.58,
+   "12~13": 1.0,
+   "13~14": 0.6
+  },
   "supportShareMin": 0.5,
   "csWithSupport": {
-   "me": 89,
-   "opp": 101
+   "me": 85,
+   "opp": 91
   },
   "csWithoutSupport": {
-   "me": 0,
-   "opp": 0
+   "me": 4,
+   "opp": 10
   },
-  "supportAwayRanges": [],
+  "supportAwayRanges": [
+   "8~9분"
+  ],
   "botAdcKills": {
    "opp": 1,
    "me": 1,
@@ -1384,7 +1402,7 @@
    ]
   }
  },
- "positionSource": "minute",
+ "positionSource": "replay",
  "benchmark": {
   "available": true,
   "games": 101,
