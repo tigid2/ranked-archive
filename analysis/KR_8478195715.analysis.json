@@ -959,14 +959,18 @@
    "alliesNear": [
     "니코(아군)"
    ],
-   "enemiesNear": [],
+   "enemiesNear": [
+    "나피리(적)",
+    "카이사(적)",
+    "갈리오(적)"
+   ],
    "roams": [
     {
      "who": "나피리(적)",
      "role": "정글",
-     "minuteMark": "13:00",
+     "minuteMark": "12:47",
      "wasAt": "상대 아래쪽 정글",
-     "distance": 5589
+     "distance": 4035
     }
    ],
    "damage": [
@@ -1103,7 +1107,8 @@
    "killer": "카이사(적)",
    "assists": [],
    "alliesNear": [
-    "사일러스(아군)"
+    "사일러스(아군)",
+    "니코(아군)"
    ],
    "enemiesNear": [
     "카이사(적)",
@@ -1249,9 +1254,9 @@
     {
      "who": "나피리(적)",
      "role": "정글",
-     "minuteMark": "23:00",
-     "wasAt": "미드 라인",
-     "distance": 1568
+     "minuteMark": "22:33",
+     "wasAt": "우리 위쪽 정글",
+     "distance": 5042
     }
    ],
    "damage": [
@@ -1384,7 +1389,8 @@
     "갈리오(적)"
    ],
    "alliesNear": [
-    "사일러스(아군)"
+    "사일러스(아군)",
+    "니코(아군)"
    ],
    "enemiesNear": [
     "자르반 4세(적)",
@@ -1396,16 +1402,16 @@
     {
      "who": "나피리(적)",
      "role": "정글",
-     "minuteMark": "25:00",
-     "wasAt": "우리 아래쪽 정글",
-     "distance": 2324
+     "minuteMark": "24:39",
+     "wasAt": "아래쪽 강가(드래곤 쪽)",
+     "distance": 4885
     },
     {
      "who": "자르반 4세(적)",
      "role": "탑",
-     "minuteMark": "25:00",
-     "wasAt": "우리 아래쪽 정글",
-     "distance": 2433
+     "minuteMark": "24:39",
+     "wasAt": "아래쪽 강가(드래곤 쪽)",
+     "distance": 4765
     }
    ],
    "damage": [
@@ -1565,10 +1571,8 @@
     "애니(적)"
    ],
    "alliesNear": [
-    "요네(아군)",
     "사일러스(아군)",
-    "이렐리아(아군)",
-    "니코(아군)"
+    "이렐리아(아군)"
    ],
    "enemiesNear": [
     "자르반 4세(적)",
@@ -1579,23 +1583,23 @@
     {
      "who": "나피리(적)",
      "role": "정글",
-     "minuteMark": "29:00",
-     "wasAt": "우리 위쪽 정글",
-     "distance": 5295
+     "minuteMark": "29:19",
+     "wasAt": "미드 라인",
+     "distance": 3834
     },
     {
      "who": "자르반 4세(적)",
      "role": "탑",
-     "minuteMark": "29:00",
-     "wasAt": "탑 라인",
-     "distance": 10112
+     "minuteMark": "29:19",
+     "wasAt": "미드 라인",
+     "distance": 3336
     },
     {
      "who": "애니(적)",
      "role": "미드",
-     "minuteMark": "29:00",
-     "wasAt": "바텀 라인",
-     "distance": 3181
+     "minuteMark": "29:19",
+     "wasAt": "우리 아래쪽 정글",
+     "distance": 2561
     }
    ],
    "damage": [
@@ -1800,7 +1804,7 @@
    "name": "마법공학 드래곤",
    "ours": false,
    "iWasDead": false,
-   "myDistance30sBefore": 2524
+   "myDistance30sBefore": 2778
   },
   {
    "t": "8:50",
@@ -1828,14 +1832,14 @@
    "name": "바다 드래곤",
    "ours": true,
    "iWasDead": false,
-   "myDistance30sBefore": 3077
+   "myDistance30sBefore": 1827
   },
   {
    "t": "18:59",
    "name": "화학공학 드래곤",
    "ours": false,
    "iWasDead": true,
-   "myDistance30sBefore": 3049
+   "myDistance30sBefore": 7326
   },
   {
    "t": "19:42",
@@ -1849,7 +1853,7 @@
    "name": "화학공학 드래곤",
    "ours": false,
    "iWasDead": false,
-   "myDistance30sBefore": 2931
+   "myDistance30sBefore": 2107
   },
   {
    "t": "30:39",
@@ -2316,19 +2320,30 @@
    "13": true,
    "14": true
   },
-  "supportBotShare": null,
+  "supportBotShare": {
+   "2~3": 0.67,
+   "3~4": 0.6,
+   "4~5": 1.0,
+   "5~6": 0.67,
+   "6~7": 1.0,
+   "7~8": 0.65,
+   "8~9": 1.0,
+   "9~10": 1.0,
+   "10~11": 0.65,
+   "11~12": 0.5,
+   "12~13": 0.97,
+   "13~14": 0.7
+  },
   "supportShareMin": 0.5,
   "csWithSupport": {
-   "me": 55,
-   "opp": 68
+   "me": 68,
+   "opp": 78
   },
   "csWithoutSupport": {
-   "me": 13,
-   "opp": 10
+   "me": 0,
+   "opp": 0
   },
-  "supportAwayRanges": [
-   "11~13분"
-  ],
+  "supportAwayRanges": [],
   "botAdcKills": {
    "opp": 3,
    "me": 2,
@@ -2358,7 +2373,7 @@
    ]
   }
  },
- "positionSource": "minute",
+ "positionSource": "replay",
  "benchmark": {
   "available": false,
   "reason": "이 챔피언의 기준 데이터가 아직 없어요."
