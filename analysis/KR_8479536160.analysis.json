@@ -953,17 +953,20 @@
    "assists": [
     "시비르(적)"
    ],
-   "alliesNear": [],
+   "alliesNear": [
+    "모르가나(아군)"
+   ],
    "enemiesNear": [
-    "룰루(적)"
+    "나피리(적)",
+    "시비르(적)"
    ],
    "roams": [
     {
      "who": "나피리(적)",
      "role": "정글",
-     "minuteMark": "2:00",
+     "minuteMark": "2:02",
      "wasAt": "미드 라인",
-     "distance": 7999
+     "distance": 7344
     }
    ],
    "damage": [
@@ -1104,7 +1107,8 @@
     "모르가나(아군)"
    ],
    "enemiesNear": [
-    "나피리(적)"
+    "시비르(적)",
+    "룰루(적)"
    ],
    "roams": [],
    "damage": [
@@ -1246,6 +1250,7 @@
     "모르가나(아군)"
    ],
    "enemiesNear": [
+    "나피리(적)",
     "시비르(적)",
     "룰루(적)"
    ],
@@ -1378,16 +1383,18 @@
     "요네(아군)"
    ],
    "enemiesNear": [
+    "가렌(적)",
     "나피리(적)",
-    "시비르(적)"
+    "시비르(적)",
+    "룰루(적)"
    ],
    "roams": [
     {
      "who": "나피리(적)",
      "role": "정글",
-     "minuteMark": "21:00",
-     "wasAt": "우리 아래쪽 정글",
-     "distance": 2230
+     "minuteMark": "20:36",
+     "wasAt": "아래쪽 강가(드래곤 쪽)",
+     "distance": 1452
     }
    ],
    "damage": [
@@ -1544,6 +1551,7 @@
     "모르가나(아군)"
    ],
    "enemiesNear": [
+    "가렌(적)",
     "나피리(적)",
     "시비르(적)",
     "룰루(적)"
@@ -1552,9 +1560,9 @@
     {
      "who": "가렌(적)",
      "role": "탑",
-     "minuteMark": "23:00",
-     "wasAt": "위쪽 강가(바론 쪽)",
-     "distance": 3152
+     "minuteMark": "22:37",
+     "wasAt": "탑 라인",
+     "distance": 5802
     }
    ],
    "damage": [
@@ -1717,9 +1725,9 @@
     {
      "who": "나피리(적)",
      "role": "정글",
-     "minuteMark": "25:00",
-     "wasAt": "상대 아래쪽 정글",
-     "distance": 39
+     "minuteMark": "24:30",
+     "wasAt": "탑 라인",
+     "distance": 7671
     }
    ],
    "damage": [
@@ -1862,7 +1870,10 @@
    "zone": "탑 라인",
    "killer": "나피리(적)",
    "assists": [],
-   "alliesNear": [],
+   "alliesNear": [
+    "요네(아군)",
+    "모르가나(아군)"
+   ],
    "enemiesNear": [
     "나피리(적)"
    ],
@@ -1870,9 +1881,9 @@
     {
      "who": "나피리(적)",
      "role": "정글",
-     "minuteMark": "30:00",
+     "minuteMark": "29:45",
      "wasAt": "탑 라인",
-     "distance": 900
+     "distance": 3297
     }
    ],
    "damage": [
@@ -2010,15 +2021,18 @@
     "모르가나(아군)"
    ],
    "enemiesNear": [
-    "가렌(적)"
+    "가렌(적)",
+    "카사딘(적)",
+    "시비르(적)",
+    "룰루(적)"
    ],
    "roams": [
     {
      "who": "카사딘(적)",
      "role": "미드",
-     "minuteMark": "33:00",
+     "minuteMark": "33:12",
      "wasAt": "미드 라인",
-     "distance": 4801
+     "distance": 3643
     }
    ],
    "damage": [
@@ -2175,10 +2189,14 @@
    "alliesNear": [
     "크산테(아군)",
     "사일러스(아군)",
+    "요네(아군)",
     "모르가나(아군)"
    ],
    "enemiesNear": [
-    "가렌(적)"
+    "가렌(적)",
+    "카사딘(적)",
+    "시비르(적)",
+    "룰루(적)"
    ],
    "roams": [
     {
@@ -2186,7 +2204,7 @@
      "role": "미드",
      "minuteMark": "38:00",
      "wasAt": "미드 라인",
-     "distance": 1700
+     "distance": 1845
     }
    ],
    "damage": [
@@ -2406,7 +2424,7 @@
    "name": "바람 드래곤",
    "ours": false,
    "iWasDead": false,
-   "myDistance30sBefore": 3489
+   "myDistance30sBefore": 3796
   },
   {
    "t": "10:20",
@@ -2441,42 +2459,42 @@
    "name": "바다 드래곤",
    "ours": true,
    "iWasDead": false,
-   "myDistance30sBefore": 3237
+   "myDistance30sBefore": 3264
   },
   {
    "t": "22:18",
    "name": "화염 드래곤",
    "ours": true,
    "iWasDead": false,
-   "myDistance30sBefore": 5732
+   "myDistance30sBefore": 9734
   },
   {
    "t": "27:16",
    "name": "바론",
    "ours": true,
    "iWasDead": false,
-   "myDistance30sBefore": 2935
+   "myDistance30sBefore": 1502
   },
   {
    "t": "27:44",
    "name": "화염 드래곤",
    "ours": true,
    "iWasDead": false,
-   "myDistance30sBefore": 9050
+   "myDistance30sBefore": 7722
   },
   {
    "t": "32:51",
    "name": "화염 드래곤",
    "ours": true,
    "iWasDead": false,
-   "myDistance30sBefore": 5506
+   "myDistance30sBefore": 3376
   },
   {
    "t": "33:29",
    "name": "바론",
    "ours": true,
    "iWasDead": false,
-   "myDistance30sBefore": 3539
+   "myDistance30sBefore": 3700
   }
  ],
  "buildings": [
@@ -2922,19 +2940,30 @@
    "13": true,
    "14": true
   },
-  "supportBotShare": null,
+  "supportBotShare": {
+   "2~3": 0.77,
+   "3~4": 0.92,
+   "4~5": 0.7,
+   "5~6": 1.0,
+   "6~7": 0.7,
+   "7~8": 1.0,
+   "8~9": 0.68,
+   "9~10": 1.0,
+   "10~11": 1.0,
+   "11~12": 1.0,
+   "12~13": 0.72,
+   "13~14": 0.72
+  },
   "supportShareMin": 0.5,
   "csWithSupport": {
-   "me": 77,
-   "opp": 91
+   "me": 88,
+   "opp": 100
   },
   "csWithoutSupport": {
-   "me": 11,
-   "opp": 9
+   "me": 0,
+   "opp": 0
   },
-  "supportAwayRanges": [
-   "2~4분"
-  ],
+  "supportAwayRanges": [],
   "botAdcKills": {
    "opp": 1,
    "me": 3,
@@ -2960,7 +2989,7 @@
    ]
   }
  },
- "positionSource": "minute",
+ "positionSource": "replay",
  "benchmark": {
   "available": true,
   "games": 101,
