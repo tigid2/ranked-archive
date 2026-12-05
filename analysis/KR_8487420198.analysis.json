@@ -522,16 +522,22 @@
     "바이(적)"
    ],
    "alliesNear": [
-    "오공(아군)"
+    "오공(아군)",
+    "트위스티드 페이트(아군)",
+    "세라핀(아군)"
    ],
-   "enemiesNear": [],
+   "enemiesNear": [
+    "바이(적)",
+    "애니(적)",
+    "케이틀린(적)"
+   ],
    "roams": [
     {
      "who": "바이(적)",
      "role": "정글",
-     "minuteMark": "8:00",
-     "wasAt": "아래쪽 강가(드래곤 쪽)",
-     "distance": 2683
+     "minuteMark": "7:42",
+     "wasAt": "우리 아래쪽 정글",
+     "distance": 1861
     }
    ],
    "damage": [
@@ -684,9 +690,9 @@
     {
      "who": "애니(적)",
      "role": "미드",
-     "minuteMark": "11:00",
-     "wasAt": "바텀 라인",
-     "distance": 465
+     "minuteMark": "10:30",
+     "wasAt": "미드 라인",
+     "distance": 7575
     }
    ],
    "damage": [
@@ -844,7 +850,7 @@
    "name": "대지 드래곤",
    "ours": false,
    "iWasDead": true,
-   "myDistance30sBefore": 746
+   "myDistance30sBefore": 1289
   },
   {
    "t": "9:32",
@@ -872,7 +878,7 @@
    "name": "화학공학 드래곤",
    "ours": true,
    "iWasDead": false,
-   "myDistance30sBefore": 3647
+   "myDistance30sBefore": 3606
   }
  ],
  "buildings": [
@@ -1076,19 +1082,31 @@
    "13": false,
    "14": false
   },
-  "supportBotShare": null,
+  "supportBotShare": {
+   "2~3": 1.0,
+   "3~4": 1.0,
+   "4~5": 0.9,
+   "5~6": 0.57,
+   "6~7": 1.0,
+   "7~8": 0.4,
+   "8~9": 0.18,
+   "9~10": 0.85,
+   "10~11": 1.0,
+   "11~12": 0.42,
+   "12~13": 0.0,
+   "13~14": 0.0
+  },
   "supportShareMin": 0.5,
   "csWithSupport": {
-   "me": 40,
-   "opp": 21
+   "me": 70,
+   "opp": 44
   },
   "csWithoutSupport": {
-   "me": 58,
-   "opp": 54
+   "me": 28,
+   "opp": 31
   },
   "supportAwayRanges": [
-   "4~6분",
-   "7~10분",
+   "7~9분",
    "11~14분"
   ],
   "botAdcKills": {
@@ -1107,7 +1125,7 @@
    ]
   }
  },
- "positionSource": "minute",
+ "positionSource": "replay",
  "benchmark": {
   "available": true,
   "games": 101,
