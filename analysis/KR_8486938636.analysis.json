@@ -602,9 +602,9 @@
     {
      "who": "리 신(적)",
      "role": "정글",
-     "minuteMark": "10:00",
-     "wasAt": "상대 위쪽 정글",
-     "distance": 11026
+     "minuteMark": "10:20",
+     "wasAt": "블루팀 본진",
+     "distance": 9413
     }
    ],
    "damage": [
@@ -785,14 +785,14 @@
    "name": "대지 드래곤",
    "ours": true,
    "iWasDead": false,
-   "myDistance30sBefore": 1980
+   "myDistance30sBefore": 3259
   },
   {
    "t": "17:25",
    "name": "바다 드래곤",
    "ours": true,
    "iWasDead": false,
-   "myDistance30sBefore": 3763
+   "myDistance30sBefore": 4241
   },
   {
    "t": "18:32",
@@ -1046,7 +1046,7 @@
   "supportAtBot": {
    "2": true,
    "3": true,
-   "4": true,
+   "4": false,
    "5": true,
    "6": true,
    "7": true,
@@ -1058,17 +1058,32 @@
    "13": true,
    "14": true
   },
-  "supportBotShare": null,
+  "supportBotShare": {
+   "2~3": 1.0,
+   "3~4": 0.85,
+   "4~5": 0.63,
+   "5~6": 1.0,
+   "6~7": 1.0,
+   "7~8": 1.0,
+   "8~9": 0.55,
+   "9~10": 1.0,
+   "10~11": 1.0,
+   "11~12": 0.52,
+   "12~13": 1.0,
+   "13~14": 0.33
+  },
   "supportShareMin": 0.5,
   "csWithSupport": {
-   "me": 97,
-   "opp": 72
+   "me": 89,
+   "opp": 68
   },
   "csWithoutSupport": {
-   "me": 0,
-   "opp": 0
+   "me": 8,
+   "opp": 4
   },
-  "supportAwayRanges": [],
+  "supportAwayRanges": [
+   "13~14분"
+  ],
   "botAdcKills": {
    "opp": 3,
    "me": 1,
@@ -1094,7 +1109,7 @@
    ]
   }
  },
- "positionSource": "minute",
+ "positionSource": "replay",
  "benchmark": {
   "available": true,
   "games": 62,
