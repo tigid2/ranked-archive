@@ -863,15 +863,15 @@
    "assists": [],
    "alliesNear": [],
    "enemiesNear": [
-    "이즈리얼(적)"
+    "트위치(적)"
    ],
    "roams": [
     {
      "who": "트위치(적)",
      "role": "정글",
-     "minuteMark": "6:00",
+     "minuteMark": "5:46",
      "wasAt": "상대 아래쪽 정글",
-     "distance": 5250
+     "distance": 6423
     }
    ],
    "damage": [
@@ -998,19 +998,19 @@
     "이즈리얼(적)",
     "리 신(적)"
    ],
-   "alliesNear": [
-    "럭스(아군)"
-   ],
+   "alliesNear": [],
    "enemiesNear": [
+    "트위치(적)",
+    "이즈리얼(적)",
     "리 신(적)"
    ],
    "roams": [
     {
      "who": "트위치(적)",
      "role": "정글",
-     "minuteMark": "11:00",
+     "minuteMark": "10:54",
      "wasAt": "바텀 라인",
-     "distance": 4007
+     "distance": 4727
     }
    ],
    "damage": [
@@ -1167,9 +1167,9 @@
     {
      "who": "이렐리아(적)",
      "role": "탑",
-     "minuteMark": "12:00",
+     "minuteMark": "12:18",
      "wasAt": "탑 라인",
-     "distance": 13578
+     "distance": 12978
     }
    ],
    "damage": [
@@ -1324,9 +1324,9 @@
     {
      "who": "이렐리아(적)",
      "role": "탑",
-     "minuteMark": "15:00",
+     "minuteMark": "15:23",
      "wasAt": "탑 라인",
-     "distance": 6906
+     "distance": 6922
     }
    ],
    "damage": [
@@ -1458,23 +1458,23 @@
     "럭스(아군)"
    ],
    "enemiesNear": [
-    "조이(적)",
-    "리 신(적)"
+    "트위치(적)",
+    "조이(적)"
    ],
    "roams": [
     {
      "who": "트위치(적)",
      "role": "정글",
-     "minuteMark": "21:00",
+     "minuteMark": "20:56",
      "wasAt": "상대 아래쪽 정글",
-     "distance": 3907
+     "distance": 3162
     },
     {
      "who": "조이(적)",
      "role": "미드",
-     "minuteMark": "21:00",
-     "wasAt": "상대 아래쪽 정글",
-     "distance": 1874
+     "minuteMark": "20:56",
+     "wasAt": "아래쪽 강가(드래곤 쪽)",
+     "distance": 1839
     }
    ],
    "damage": [
@@ -1627,9 +1627,9 @@
     {
      "who": "조이(적)",
      "role": "미드",
-     "minuteMark": "26:00",
-     "wasAt": "아래쪽 강가(드래곤 쪽)",
-     "distance": 4051
+     "minuteMark": "26:23",
+     "wasAt": "우리 아래쪽 정글",
+     "distance": 2400
     }
    ],
    "damage": [
@@ -1787,23 +1787,23 @@
     {
      "who": "조이(적)",
      "role": "미드",
-     "minuteMark": "31:00",
+     "minuteMark": "31:29",
      "wasAt": "바텀 라인",
-     "distance": 6897
+     "distance": 8550
     },
     {
      "who": "이렐리아(적)",
      "role": "탑",
-     "minuteMark": "31:00",
-     "wasAt": "위쪽 강가(바론 쪽)",
-     "distance": 4980
+     "minuteMark": "31:29",
+     "wasAt": "미드 라인",
+     "distance": 6741
     },
     {
      "who": "트위치(적)",
      "role": "정글",
-     "minuteMark": "31:00",
-     "wasAt": "탑 라인",
-     "distance": 6386
+     "minuteMark": "31:29",
+     "wasAt": "상대 아래쪽 정글",
+     "distance": 4961
     }
    ],
    "damage": [
@@ -1976,16 +1976,16 @@
     {
      "who": "조이(적)",
      "role": "미드",
-     "minuteMark": "34:00",
+     "minuteMark": "34:12",
      "wasAt": "미드 라인",
-     "distance": 3501
+     "distance": 1789
     },
     {
      "who": "이렐리아(적)",
      "role": "탑",
-     "minuteMark": "34:00",
-     "wasAt": "미드 라인",
-     "distance": 3760
+     "minuteMark": "34:12",
+     "wasAt": "우리 본진",
+     "distance": 822
     }
    ],
    "damage": [
@@ -2234,7 +2234,7 @@
    "name": "화염 드래곤",
    "ours": true,
    "iWasDead": false,
-   "myDistance30sBefore": 3654
+   "myDistance30sBefore": 2384
   },
   {
    "t": "9:45",
@@ -2269,7 +2269,7 @@
    "name": "대지 드래곤",
    "ours": false,
    "iWasDead": false,
-   "myDistance30sBefore": 2779
+   "myDistance30sBefore": 2780
   },
   {
    "t": "22:05",
@@ -2283,28 +2283,28 @@
    "name": "바론",
    "ours": false,
    "iWasDead": false,
-   "myDistance30sBefore": 4533
+   "myDistance30sBefore": 4480
   },
   {
    "t": "28:01",
    "name": "바람 드래곤",
    "ours": false,
    "iWasDead": false,
-   "myDistance30sBefore": 6488
+   "myDistance30sBefore": 5386
   },
   {
    "t": "33:17",
    "name": "바람 드래곤",
    "ours": false,
    "iWasDead": false,
-   "myDistance30sBefore": 7526
+   "myDistance30sBefore": null
   },
   {
    "t": "33:46",
    "name": "바론",
    "ours": false,
    "iWasDead": false,
-   "myDistance30sBefore": 6525
+   "myDistance30sBefore": 4347
   }
  ],
  "buildings": [
@@ -2786,18 +2786,31 @@
    "13": true,
    "14": true
   },
-  "supportBotShare": null,
+  "supportBotShare": {
+   "2~3": 1.0,
+   "3~4": 1.0,
+   "4~5": 0.67,
+   "5~6": 0.9,
+   "6~7": 0.55,
+   "7~8": 0.33,
+   "8~9": 1.0,
+   "9~10": 1.0,
+   "10~11": 1.0,
+   "11~12": 0.65,
+   "12~13": 0.72,
+   "13~14": 0.72
+  },
   "supportShareMin": 0.5,
   "csWithSupport": {
    "me": 83,
-   "opp": 93
+   "opp": 94
   },
   "csWithoutSupport": {
    "me": 13,
-   "opp": 10
+   "opp": 9
   },
   "supportAwayRanges": [
-   "5~7분"
+   "7~8분"
   ],
   "botAdcKills": {
    "opp": 3,
@@ -2832,7 +2845,7 @@
    ]
   }
  },
- "positionSource": "minute",
+ "positionSource": "replay",
  "benchmark": {
   "available": true,
   "games": 101,
