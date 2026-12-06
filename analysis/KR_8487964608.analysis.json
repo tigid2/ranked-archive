@@ -1065,21 +1065,24 @@
     "비에고(아군)",
     "잔나(아군)"
    ],
-   "enemiesNear": [],
+   "enemiesNear": [
+    "리 신(적)",
+    "오리아나(적)"
+   ],
    "roams": [
     {
      "who": "오리아나(적)",
      "role": "미드",
-     "minuteMark": "22:00",
+     "minuteMark": "22:06",
      "wasAt": "미드 라인",
-     "distance": 5631
+     "distance": 5334
     },
     {
      "who": "리 신(적)",
      "role": "정글",
-     "minuteMark": "22:00",
+     "minuteMark": "22:06",
      "wasAt": "레드팀 본진",
-     "distance": 11434
+     "distance": 10771
     }
    ],
    "damage": [
@@ -1224,7 +1227,11 @@
     "말파이트(적)",
     "제라스(적)"
    ],
-   "alliesNear": [],
+   "alliesNear": [
+    "비에고(아군)",
+    "에코(아군)",
+    "잔나(아군)"
+   ],
    "enemiesNear": [
     "말파이트(적)",
     "리 신(적)"
@@ -1233,16 +1240,16 @@
     {
      "who": "리 신(적)",
      "role": "정글",
-     "minuteMark": "26:00",
+     "minuteMark": "26:22",
      "wasAt": "미드 라인",
-     "distance": 6254
+     "distance": 6252
     },
     {
      "who": "말파이트(적)",
      "role": "탑",
-     "minuteMark": "26:00",
-     "wasAt": "탑 라인",
-     "distance": 7840
+     "minuteMark": "26:22",
+     "wasAt": "상대 위쪽 정글",
+     "distance": 1378
     }
    ],
    "damage": [
@@ -1392,7 +1399,6 @@
    ],
    "alliesNear": [],
    "enemiesNear": [
-    "말파이트(적)",
     "오리아나(적)",
     "제라스(적)"
    ],
@@ -1400,9 +1406,9 @@
     {
      "who": "오리아나(적)",
      "role": "미드",
-     "minuteMark": "29:00",
-     "wasAt": "상대 위쪽 정글",
-     "distance": 5239
+     "minuteMark": "29:23",
+     "wasAt": "위쪽 강가(바론 쪽)",
+     "distance": 5927
     }
    ],
    "damage": [
@@ -1548,6 +1554,7 @@
     "제라스(적)"
    ],
    "alliesNear": [
+    "케이틀린(아군)",
     "비에고(아군)",
     "에코(아군)",
     "잔나(아군)"
@@ -1555,15 +1562,16 @@
    "enemiesNear": [
     "말파이트(적)",
     "리 신(적)",
+    "오리아나(적)",
     "이즈리얼(적)"
    ],
    "roams": [
     {
      "who": "리 신(적)",
      "role": "정글",
-     "minuteMark": "37:00",
+     "minuteMark": "37:14",
      "wasAt": "상대 위쪽 정글",
-     "distance": 4027
+     "distance": 2894
     }
    ],
    "damage": [
@@ -1719,8 +1727,6 @@
     "제라스(적)"
    ],
    "alliesNear": [
-    "케이틀린(아군)",
-    "비에고(아군)",
     "에코(아군)",
     "잔나(아군)"
    ],
@@ -1735,23 +1741,23 @@
     {
      "who": "말파이트(적)",
      "role": "탑",
-     "minuteMark": "45:00",
-     "wasAt": "우리 본진",
-     "distance": 911
+     "minuteMark": "44:34",
+     "wasAt": "미드 라인",
+     "distance": 3543
     },
     {
      "who": "리 신(적)",
      "role": "정글",
-     "minuteMark": "45:00",
-     "wasAt": "우리 본진",
-     "distance": 923
+     "minuteMark": "44:34",
+     "wasAt": "미드 라인",
+     "distance": 2607
     },
     {
      "who": "오리아나(적)",
      "role": "미드",
-     "minuteMark": "45:00",
-     "wasAt": "우리 본진",
-     "distance": 984
+     "minuteMark": "44:34",
+     "wasAt": "탑 라인",
+     "distance": 12093
     }
    ],
    "damage": [
@@ -1984,7 +1990,7 @@
    "name": "화염 드래곤",
    "ours": true,
    "iWasDead": false,
-   "myDistance30sBefore": 10034
+   "myDistance30sBefore": 3197
   },
   {
    "t": "8:32",
@@ -2012,7 +2018,7 @@
    "name": "대지 드래곤",
    "ours": true,
    "iWasDead": false,
-   "myDistance30sBefore": 1162
+   "myDistance30sBefore": 3293
   },
   {
    "t": "17:12",
@@ -2026,56 +2032,56 @@
    "name": "바다 드래곤",
    "ours": true,
    "iWasDead": false,
-   "myDistance30sBefore": 3054
+   "myDistance30sBefore": 4022
   },
   {
    "t": "22:31",
    "name": "바론",
    "ours": false,
    "iWasDead": false,
-   "myDistance30sBefore": 1001
+   "myDistance30sBefore": 765
   },
   {
    "t": "24:20",
    "name": "바다 드래곤",
    "ours": false,
    "iWasDead": false,
-   "myDistance30sBefore": 1954
+   "myDistance30sBefore": 2076
   },
   {
    "t": "29:44",
    "name": "바론",
    "ours": false,
    "iWasDead": false,
-   "myDistance30sBefore": 2290
+   "myDistance30sBefore": 1649
   },
   {
    "t": "30:08",
    "name": "바다 드래곤",
    "ours": false,
    "iWasDead": true,
-   "myDistance30sBefore": 1125
+   "myDistance30sBefore": 2208
   },
   {
    "t": "35:41",
    "name": "바다 드래곤",
    "ours": false,
    "iWasDead": false,
-   "myDistance30sBefore": 7244
+   "myDistance30sBefore": 7598
   },
   {
    "t": "39:39",
    "name": "바론",
    "ours": true,
    "iWasDead": false,
-   "myDistance30sBefore": 5945
+   "myDistance30sBefore": 3491
   },
   {
    "t": "40:57",
    "name": "바다 드래곤",
    "ours": false,
    "iWasDead": false,
-   "myDistance30sBefore": 2771
+   "myDistance30sBefore": 4593
   }
  ],
  "buildings": [
@@ -2645,23 +2651,34 @@
    "10": false,
    "11": true,
    "12": true,
-   "13": false,
+   "13": true,
    "14": true
   },
-  "supportBotShare": null,
+  "supportBotShare": {
+   "2~3": 1.0,
+   "3~4": 1.0,
+   "4~5": 1.0,
+   "5~6": 0.87,
+   "6~7": 0.78,
+   "7~8": 0.45,
+   "8~9": 1.0,
+   "9~10": 1.0,
+   "10~11": 0.73,
+   "11~12": 1.0,
+   "12~13": 1.0,
+   "13~14": 0.7
+  },
   "supportShareMin": 0.5,
   "csWithSupport": {
-   "me": 42,
-   "opp": 61
+   "me": 70,
+   "opp": 90
   },
   "csWithoutSupport": {
-   "me": 29,
-   "opp": 40
+   "me": 1,
+   "opp": 11
   },
   "supportAwayRanges": [
-   "5~7분",
-   "9~11분",
-   "12~14분"
+   "7~8분"
   ],
   "botAdcKills": {
    "opp": 2,
@@ -2679,7 +2696,7 @@
    "myDeaths": []
   }
  },
- "positionSource": "minute",
+ "positionSource": "replay",
  "benchmark": {
   "available": false,
   "reason": "이 챔피언의 기준 데이터가 아직 없어요."
