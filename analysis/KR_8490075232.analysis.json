@@ -868,7 +868,10 @@
    "alliesNear": [
     "모르가나(아군)"
    ],
-   "enemiesNear": [],
+   "enemiesNear": [
+    "미스 포츈(적)",
+    "세라핀(적)"
+   ],
    "roams": [],
    "damage": [
     [
@@ -1287,11 +1290,12 @@
    "zone": "미드 라인",
    "killer": "미스 포츈(적)",
    "assists": [],
-   "alliesNear": [],
+   "alliesNear": [
+    "모르가나(아군)"
+   ],
    "enemiesNear": [
     "르블랑(적)",
-    "미스 포츈(적)",
-    "세라핀(적)"
+    "미스 포츈(적)"
    ],
    "roams": [],
    "damage": [
@@ -1421,16 +1425,22 @@
     "세라핀(적)"
    ],
    "alliesNear": [
-    "모르가나(아군)"
+    "비에고(아군)",
+    "트위스티드 페이트(아군)"
    ],
-   "enemiesNear": [],
+   "enemiesNear": [
+    "요네(적)",
+    "르블랑(적)",
+    "미스 포츈(적)",
+    "세라핀(적)"
+   ],
    "roams": [
     {
      "who": "르블랑(적)",
      "role": "미드",
-     "minuteMark": "20:00",
+     "minuteMark": "19:57",
      "wasAt": "블루팀 본진",
-     "distance": 8307
+     "distance": 10344
     }
    ],
    "damage": [
@@ -1570,16 +1580,20 @@
     "미스 포츈(적)"
    ],
    "alliesNear": [
-    "비에고(아군)"
+    "비에고(아군)",
+    "트위스티드 페이트(아군)"
    ],
-   "enemiesNear": [],
+   "enemiesNear": [
+    "르블랑(적)",
+    "미스 포츈(적)"
+   ],
    "roams": [
     {
      "who": "르블랑(적)",
      "role": "미드",
-     "minuteMark": "26:00",
+     "minuteMark": "25:43",
      "wasAt": "위쪽 강가(바론 쪽)",
-     "distance": 4021
+     "distance": 5330
     }
    ],
    "damage": [
@@ -1758,14 +1772,14 @@
    "name": "바다 드래곤",
    "ours": true,
    "iWasDead": false,
-   "myDistance30sBefore": 3019
+   "myDistance30sBefore": 2981
   },
   {
    "t": "14:55",
    "name": "대지 드래곤",
    "ours": true,
    "iWasDead": true,
-   "myDistance30sBefore": 2895
+   "myDistance30sBefore": 3196
   },
   {
    "t": "18:20",
@@ -1779,21 +1793,21 @@
    "name": "바람 드래곤",
    "ours": false,
    "iWasDead": false,
-   "myDistance30sBefore": 5616
+   "myDistance30sBefore": 6402
   },
   {
    "t": "25:37",
    "name": "바람 드래곤",
    "ours": true,
    "iWasDead": false,
-   "myDistance30sBefore": 10387
+   "myDistance30sBefore": 7210
   },
   {
    "t": "25:57",
    "name": "바론",
    "ours": false,
    "iWasDead": false,
-   "myDistance30sBefore": 9622
+   "myDistance30sBefore": 5627
   }
  ],
  "buildings": [
@@ -2126,19 +2140,30 @@
    "13": true,
    "14": true
   },
-  "supportBotShare": null,
+  "supportBotShare": {
+   "2~3": 1.0,
+   "3~4": 1.0,
+   "4~5": 0.7,
+   "5~6": 0.92,
+   "6~7": 1.0,
+   "7~8": 0.58,
+   "8~9": 1.0,
+   "9~10": 1.0,
+   "10~11": 1.0,
+   "11~12": 0.67,
+   "12~13": 1.0,
+   "13~14": 1.0
+  },
   "supportShareMin": 0.5,
   "csWithSupport": {
-   "me": 69,
-   "opp": 96
+   "me": 82,
+   "opp": 116
   },
   "csWithoutSupport": {
-   "me": 13,
-   "opp": 20
+   "me": 0,
+   "opp": 0
   },
-  "supportAwayRanges": [
-   "4~6분"
-  ],
+  "supportAwayRanges": [],
   "botAdcKills": {
    "opp": 2,
    "me": 3,
@@ -2168,7 +2193,7 @@
    ]
   }
  },
- "positionSource": "minute",
+ "positionSource": "replay",
  "benchmark": {
   "available": true,
   "games": 62,
