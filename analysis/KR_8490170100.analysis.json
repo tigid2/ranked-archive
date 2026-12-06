@@ -890,9 +890,9 @@
     {
      "who": "판테온(적)",
      "role": "정글",
-     "minuteMark": "5:00",
-     "wasAt": "바텀 라인",
-     "distance": 861
+     "minuteMark": "4:33",
+     "wasAt": "상대 아래쪽 정글",
+     "distance": 6391
     }
    ],
    "damage": [
@@ -1040,15 +1040,16 @@
     "파이크(아군)"
    ],
    "enemiesNear": [
-    "판테온(적)"
+    "판테온(적)",
+    "밀리오(적)"
    ],
    "roams": [
     {
      "who": "판테온(적)",
      "role": "정글",
-     "minuteMark": "10:00",
-     "wasAt": "아래쪽 강가(드래곤 쪽)",
-     "distance": 2007
+     "minuteMark": "9:35",
+     "wasAt": "상대 위쪽 정글",
+     "distance": 9504
     }
    ],
    "damage": [
@@ -1176,6 +1177,7 @@
     "파이크(아군)"
    ],
    "enemiesNear": [
+    "판테온(적)",
     "트리스타나(적)",
     "밀리오(적)"
    ],
@@ -1183,16 +1185,16 @@
     {
      "who": "제라스(적)",
      "role": "미드",
-     "minuteMark": "12:00",
+     "minuteMark": "11:52",
      "wasAt": "미드 라인",
-     "distance": 6169
+     "distance": 6045
     },
     {
      "who": "판테온(적)",
      "role": "정글",
-     "minuteMark": "12:00",
-     "wasAt": "미드 라인",
-     "distance": 5588
+     "minuteMark": "11:52",
+     "wasAt": "아래쪽 강가(드래곤 쪽)",
+     "distance": 2437
     }
    ],
    "damage": [
@@ -1356,7 +1358,10 @@
     "트린다미어(아군)",
     "파이크(아군)"
    ],
-   "enemiesNear": [],
+   "enemiesNear": [
+    "트리스타나(적)",
+    "밀리오(적)"
+   ],
    "roams": [],
    "damage": [
     [
@@ -1496,22 +1501,24 @@
     "파이크(아군)"
    ],
    "enemiesNear": [
+    "판테온(적)",
+    "트리스타나(적)",
     "밀리오(적)"
    ],
    "roams": [
     {
      "who": "제라스(적)",
      "role": "미드",
-     "minuteMark": "18:00",
-     "wasAt": "상대 아래쪽 정글",
-     "distance": 5983
+     "minuteMark": "17:39",
+     "wasAt": "미드 라인",
+     "distance": 7587
     },
     {
      "who": "판테온(적)",
      "role": "정글",
-     "minuteMark": "18:00",
-     "wasAt": "아래쪽 강가(드래곤 쪽)",
-     "distance": 3317
+     "minuteMark": "17:39",
+     "wasAt": "레드팀 본진",
+     "distance": 11328
     }
    ],
    "damage": [
@@ -1678,17 +1685,15 @@
    "enemiesNear": [
     "모데카이저(적)",
     "판테온(적)",
-    "제라스(적)",
-    "트리스타나(적)",
     "밀리오(적)"
    ],
    "roams": [
     {
      "who": "모데카이저(적)",
      "role": "탑",
-     "minuteMark": "26:00",
-     "wasAt": "탑 라인",
-     "distance": 4295
+     "minuteMark": "26:20",
+     "wasAt": "위쪽 강가(바론 쪽)",
+     "distance": 3819
     }
    ],
    "damage": [
@@ -1839,9 +1844,9 @@
     {
      "who": "판테온(적)",
      "role": "정글",
-     "minuteMark": "30:00",
-     "wasAt": "상대 위쪽 정글",
-     "distance": 4804
+     "minuteMark": "30:28",
+     "wasAt": "우리 위쪽 정글",
+     "distance": 2551
     }
    ],
    "damage": [
@@ -1978,6 +1983,8 @@
    "killer": "모데카이저(적)",
    "assists": [],
    "alliesNear": [
+    "트린다미어(아군)",
+    "신드라(아군)",
     "파이크(아군)"
    ],
    "enemiesNear": [
@@ -1991,9 +1998,9 @@
     {
      "who": "모데카이저(적)",
      "role": "탑",
-     "minuteMark": "34:00",
-     "wasAt": "바텀 라인",
-     "distance": 5024
+     "minuteMark": "34:18",
+     "wasAt": "아래쪽 강가(드래곤 쪽)",
+     "distance": 3649
     }
    ],
    "damage": [
@@ -2125,7 +2132,6 @@
    "alliesNear": [
     "케넨(아군)",
     "트린다미어(아군)",
-    "신드라(아군)",
     "파이크(아군)"
    ],
    "enemiesNear": [
@@ -2139,16 +2145,16 @@
     {
      "who": "판테온(적)",
      "role": "정글",
-     "minuteMark": "35:00",
-     "wasAt": "우리 아래쪽 정글",
-     "distance": 6141
+     "minuteMark": "35:21",
+     "wasAt": "미드 라인",
+     "distance": 4026
     },
     {
      "who": "제라스(적)",
      "role": "미드",
-     "minuteMark": "35:00",
+     "minuteMark": "35:21",
      "wasAt": "미드 라인",
-     "distance": 8059
+     "distance": 4259
     }
    ],
    "damage": [
@@ -2313,7 +2319,7 @@
    "name": "화염 드래곤",
    "ours": true,
    "iWasDead": false,
-   "myDistance30sBefore": 2882
+   "myDistance30sBefore": 2293
   },
   {
    "t": "8:11",
@@ -2341,7 +2347,7 @@
    "name": "바다 드래곤",
    "ours": true,
    "iWasDead": false,
-   "myDistance30sBefore": 3112
+   "myDistance30sBefore": 2174
   },
   {
    "t": "15:48",
@@ -2355,21 +2361,21 @@
    "name": "대지 드래곤",
    "ours": false,
    "iWasDead": true,
-   "myDistance30sBefore": 3682
+   "myDistance30sBefore": 3634
   },
   {
    "t": "23:55",
    "name": "대지 드래곤",
    "ours": true,
    "iWasDead": false,
-   "myDistance30sBefore": 5926
+   "myDistance30sBefore": 4535
   },
   {
    "t": "27:26",
    "name": "바론",
    "ours": false,
    "iWasDead": true,
-   "myDistance30sBefore": 1282
+   "myDistance30sBefore": 1283
   },
   {
    "t": "29:34",
@@ -2383,14 +2389,14 @@
    "name": "바론",
    "ours": false,
    "iWasDead": false,
-   "myDistance30sBefore": 3126
+   "myDistance30sBefore": 3316
   },
   {
    "t": "34:44",
    "name": "대지 드래곤",
    "ours": false,
    "iWasDead": false,
-   "myDistance30sBefore": 4432
+   "myDistance30sBefore": 6494
   }
  ],
  "buildings": [
@@ -2772,19 +2778,33 @@
    "13": false,
    "14": true
   },
-  "supportBotShare": null,
+  "supportBotShare": {
+   "2~3": 1.0,
+   "3~4": 0.03,
+   "4~5": 0.72,
+   "5~6": 0.82,
+   "6~7": 0.87,
+   "7~8": 0.6,
+   "8~9": 1.0,
+   "9~10": 1.0,
+   "10~11": 0.43,
+   "11~12": 0.93,
+   "12~13": 0.45,
+   "13~14": 0.92
+  },
   "supportShareMin": 0.5,
   "csWithSupport": {
-   "me": 28,
-   "opp": 21
+   "me": 82,
+   "opp": 57
   },
   "csWithoutSupport": {
-   "me": 71,
-   "opp": 59
+   "me": 17,
+   "opp": 23
   },
   "supportAwayRanges": [
-   "3~8분",
-   "10~14분"
+   "3~4분",
+   "10~11분",
+   "12~13분"
   ],
   "botAdcKills": {
    "opp": 3,
@@ -2819,7 +2839,7 @@
    ]
   }
  },
- "positionSource": "minute",
+ "positionSource": "replay",
  "benchmark": {
   "available": true,
   "games": 101,
