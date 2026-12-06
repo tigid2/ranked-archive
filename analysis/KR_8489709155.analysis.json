@@ -612,15 +612,21 @@
     "자야(적)",
     "소나(적)"
    ],
-   "alliesNear": [],
-   "enemiesNear": [],
+   "alliesNear": [
+    "소라카(아군)"
+   ],
+   "enemiesNear": [
+    "오공(적)",
+    "자야(적)",
+    "소나(적)"
+   ],
    "roams": [
     {
      "who": "오공(적)",
      "role": "정글",
-     "minuteMark": "8:00",
+     "minuteMark": "8:05",
      "wasAt": "바텀 라인",
-     "distance": 5396
+     "distance": 3116
     }
    ],
    "damage": [
@@ -830,7 +836,7 @@
    "name": "화염 드래곤",
    "ours": false,
    "iWasDead": false,
-   "myDistance30sBefore": 7667
+   "myDistance30sBefore": 3068
   },
   {
    "t": "9:56",
@@ -851,7 +857,7 @@
    "name": "화학공학 드래곤",
    "ours": true,
    "iWasDead": false,
-   "myDistance30sBefore": 3064
+   "myDistance30sBefore": 2972
   },
   {
    "t": "15:34",
@@ -1173,20 +1179,30 @@
    "13": false,
    "14": true
   },
-  "supportBotShare": null,
+  "supportBotShare": {
+   "2~3": 1.0,
+   "3~4": 1.0,
+   "4~5": 0.65,
+   "5~6": 1.0,
+   "6~7": 0.67,
+   "7~8": 1.0,
+   "8~9": 0.88,
+   "9~10": 0.8,
+   "10~11": 1.0,
+   "11~12": 1.0,
+   "12~13": 0.93,
+   "13~14": 0.67
+  },
   "supportShareMin": 0.5,
   "csWithSupport": {
-   "me": 63,
-   "opp": 40
+   "me": 91,
+   "opp": 64
   },
   "csWithoutSupport": {
-   "me": 28,
-   "opp": 24
+   "me": 0,
+   "opp": 0
   },
-  "supportAwayRanges": [
-   "8~10분",
-   "12~14분"
-  ],
+  "supportAwayRanges": [],
   "botAdcKills": {
    "opp": 1,
    "me": 1,
@@ -1204,7 +1220,7 @@
    ]
   }
  },
- "positionSource": "minute",
+ "positionSource": "replay",
  "benchmark": {
   "available": true,
   "games": 101,
