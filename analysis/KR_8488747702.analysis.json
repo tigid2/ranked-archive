@@ -843,7 +843,9 @@
    "zone": "아래쪽 강가(드래곤 쪽)",
    "killer": "룰루(적)",
    "assists": [],
-   "alliesNear": [],
+   "alliesNear": [
+    "볼리베어(아군)"
+   ],
    "enemiesNear": [
     "제리(적)",
     "룰루(적)"
@@ -978,9 +980,9 @@
     {
      "who": "다이애나(적)",
      "role": "미드",
-     "minuteMark": "15:00",
-     "wasAt": "바텀 라인",
-     "distance": 352
+     "minuteMark": "14:31",
+     "wasAt": "미드 라인",
+     "distance": 7540
     }
    ],
    "damage": [
@@ -1116,23 +1118,22 @@
    "enemiesNear": [
     "제드(적)",
     "다이애나(적)",
-    "제리(적)",
-    "룰루(적)"
+    "제리(적)"
    ],
    "roams": [
     {
      "who": "제드(적)",
      "role": "정글",
-     "minuteMark": "16:00",
-     "wasAt": "상대 아래쪽 정글",
-     "distance": 2983
+     "minuteMark": "16:28",
+     "wasAt": "아래쪽 강가(드래곤 쪽)",
+     "distance": 3643
     },
     {
      "who": "다이애나(적)",
      "role": "미드",
-     "minuteMark": "16:00",
-     "wasAt": "아래쪽 강가(드래곤 쪽)",
-     "distance": 3514
+     "minuteMark": "16:28",
+     "wasAt": "바텀 라인",
+     "distance": 1087
     }
    ],
    "damage": [
@@ -1280,20 +1281,19 @@
    "assists": [
     "제리(적)"
    ],
-   "alliesNear": [
-    "볼리베어(아군)"
-   ],
+   "alliesNear": [],
    "enemiesNear": [
-    "제리(적)",
-    "룰루(적)"
+    "제드(적)",
+    "다이애나(적)",
+    "제리(적)"
    ],
    "roams": [
     {
      "who": "제드(적)",
      "role": "정글",
-     "minuteMark": "20:00",
+     "minuteMark": "19:52",
      "wasAt": "상대 위쪽 정글",
-     "distance": 5753
+     "distance": 4685
     }
    ],
    "damage": [
@@ -1439,28 +1439,31 @@
     "룰루(적)"
    ],
    "alliesNear": [],
-   "enemiesNear": [],
+   "enemiesNear": [
+    "제드(적)",
+    "다이애나(적)"
+   ],
    "roams": [
     {
      "who": "다이애나(적)",
      "role": "미드",
-     "minuteMark": "22:00",
-     "wasAt": "탑 라인",
-     "distance": 2807
+     "minuteMark": "21:38",
+     "wasAt": "상대 아래쪽 정글",
+     "distance": 7880
     },
     {
      "who": "잭스(적)",
      "role": "탑",
-     "minuteMark": "22:00",
+     "minuteMark": "21:38",
      "wasAt": "탑 라인",
-     "distance": 4353
+     "distance": 4936
     },
     {
      "who": "제드(적)",
      "role": "정글",
-     "minuteMark": "22:00",
-     "wasAt": "탑 라인",
-     "distance": 2804
+     "minuteMark": "21:38",
+     "wasAt": "바텀 라인",
+     "distance": 12730
     }
    ],
    "damage": [
@@ -1619,24 +1622,30 @@
     "제리(적)",
     "룰루(적)"
    ],
-   "alliesNear": [],
+   "alliesNear": [
+    "나서스(아군)",
+    "마스터 이(아군)"
+   ],
    "enemiesNear": [
+    "제드(적)",
+    "다이애나(적)",
+    "제리(적)",
     "룰루(적)"
    ],
    "roams": [
     {
      "who": "다이애나(적)",
      "role": "미드",
-     "minuteMark": "24:00",
+     "minuteMark": "23:55",
      "wasAt": "탑 라인",
-     "distance": 4041
+     "distance": 3407
     },
     {
      "who": "제드(적)",
      "role": "정글",
-     "minuteMark": "24:00",
-     "wasAt": "블루팀 본진",
-     "distance": 7313
+     "minuteMark": "23:55",
+     "wasAt": "상대 아래쪽 정글",
+     "distance": 6777
     }
    ],
    "damage": [
@@ -1799,26 +1808,24 @@
     "볼리베어(아군)"
    ],
    "enemiesNear": [
-    "잭스(적)",
     "제드(적)",
     "다이애나(적)",
-    "제리(적)",
-    "룰루(적)"
+    "제리(적)"
    ],
    "roams": [
     {
      "who": "다이애나(적)",
      "role": "미드",
-     "minuteMark": "29:00",
+     "minuteMark": "29:14",
      "wasAt": "위쪽 강가(바론 쪽)",
-     "distance": 6773
+     "distance": 6772
     },
     {
      "who": "제드(적)",
      "role": "정글",
-     "minuteMark": "29:00",
-     "wasAt": "미드 라인",
-     "distance": 1831
+     "minuteMark": "29:14",
+     "wasAt": "상대 아래쪽 정글",
+     "distance": 3862
     }
    ],
    "damage": [
@@ -1985,14 +1992,19 @@
    "alliesNear": [
     "볼리베어(아군)"
    ],
-   "enemiesNear": [],
+   "enemiesNear": [
+    "제드(적)",
+    "다이애나(적)",
+    "제리(적)",
+    "룰루(적)"
+   ],
    "roams": [
     {
      "who": "제드(적)",
      "role": "정글",
-     "minuteMark": "32:00",
-     "wasAt": "우리 아래쪽 정글",
-     "distance": 2709
+     "minuteMark": "31:36",
+     "wasAt": "상대 위쪽 정글",
+     "distance": 9243
     }
    ],
    "damage": [
@@ -2163,9 +2175,9 @@
     {
      "who": "제드(적)",
      "role": "정글",
-     "minuteMark": "33:00",
+     "minuteMark": "32:41",
      "wasAt": "우리 본진",
-     "distance": 1984
+     "distance": 2782
     }
    ],
    "damage": [
@@ -2377,7 +2389,7 @@
    "name": "바람 드래곤",
    "ours": true,
    "iWasDead": false,
-   "myDistance30sBefore": 955
+   "myDistance30sBefore": 10065
   },
   {
    "t": "8:30",
@@ -2405,7 +2417,7 @@
    "name": "대지 드래곤",
    "ours": false,
    "iWasDead": false,
-   "myDistance30sBefore": 822
+   "myDistance30sBefore": 7186
   },
   {
    "t": "17:49",
@@ -2419,28 +2431,28 @@
    "name": "화염 드래곤",
    "ours": true,
    "iWasDead": false,
-   "myDistance30sBefore": 10091
+   "myDistance30sBefore": 2891
   },
   {
    "t": "24:53",
    "name": "바론",
    "ours": true,
    "iWasDead": true,
-   "myDistance30sBefore": 3757
+   "myDistance30sBefore": 1194
   },
   {
    "t": "26:37",
    "name": "화염 드래곤",
    "ours": true,
    "iWasDead": false,
-   "myDistance30sBefore": 6225
+   "myDistance30sBefore": 4374
   },
   {
    "t": "31:49",
    "name": "화염 드래곤",
    "ours": true,
    "iWasDead": false,
-   "myDistance30sBefore": 5958
+   "myDistance30sBefore": 3053
   }
  ],
  "buildings": [
@@ -2889,19 +2901,30 @@
    "13": false,
    "14": true
   },
-  "supportBotShare": null,
+  "supportBotShare": {
+   "2~3": 1.0,
+   "3~4": 1.0,
+   "4~5": 0.52,
+   "5~6": 1.0,
+   "6~7": 0.72,
+   "7~8": 0.67,
+   "8~9": 1.0,
+   "9~10": 0.62,
+   "10~11": 0.78,
+   "11~12": 0.92,
+   "12~13": 0.97,
+   "13~14": 0.73
+  },
   "supportShareMin": 0.5,
   "csWithSupport": {
-   "me": 51,
-   "opp": 60
+   "me": 82,
+   "opp": 91
   },
   "csWithoutSupport": {
-   "me": 31,
-   "opp": 31
+   "me": 0,
+   "opp": 0
   },
-  "supportAwayRanges": [
-   "10~14분"
-  ],
+  "supportAwayRanges": [],
   "botAdcKills": {
    "opp": 3,
    "me": 1,
@@ -2927,7 +2950,7 @@
    ]
   }
  },
- "positionSource": "minute",
+ "positionSource": "replay",
  "benchmark": {
   "available": false,
   "reason": "이 챔피언의 기준 데이터가 아직 없어요."
