@@ -893,9 +893,9 @@
     {
      "who": "바이(적)",
      "role": "정글",
-     "minuteMark": "10:00",
-     "wasAt": "바텀 라인",
-     "distance": 4359
+     "minuteMark": "10:22",
+     "wasAt": "우리 아래쪽 정글",
+     "distance": 1740
     }
    ],
    "damage": [
@@ -1155,8 +1155,6 @@
    "killer": "아지르(적)",
    "assists": [],
    "alliesNear": [
-    "레넥톤(아군)",
-    "탈리야(아군)",
     "럭스(아군)"
    ],
    "enemiesNear": [
@@ -1166,9 +1164,9 @@
     {
      "who": "아지르(적)",
      "role": "미드",
-     "minuteMark": "27:00",
-     "wasAt": "미드 라인",
-     "distance": 4700
+     "minuteMark": "27:18",
+     "wasAt": "상대 아래쪽 정글",
+     "distance": 2640
     }
    ],
    "damage": [
@@ -1290,11 +1288,12 @@
    "assists": [],
    "alliesNear": [
     "레넥톤(아군)",
-    "빅토르(아군)",
+    "탈리야(아군)",
     "럭스(아군)"
    ],
    "enemiesNear": [
     "티모(적)",
+    "바이(적)",
     "코르키(적)",
     "벨코즈(적)"
    ],
@@ -1479,7 +1478,7 @@
    "name": "마법공학 드래곤",
    "ours": false,
    "iWasDead": false,
-   "myDistance30sBefore": 3091
+   "myDistance30sBefore": 3342
   },
   {
    "t": "8:14",
@@ -1507,14 +1506,14 @@
    "name": "화학공학 드래곤",
    "ours": true,
    "iWasDead": false,
-   "myDistance30sBefore": 3630
+   "myDistance30sBefore": null
   },
   {
    "t": "16:57",
    "name": "화염 드래곤",
    "ours": true,
    "iWasDead": false,
-   "myDistance30sBefore": 3023
+   "myDistance30sBefore": 3204
   },
   {
    "t": "19:03",
@@ -1528,35 +1527,35 @@
    "name": "화염 드래곤",
    "ours": true,
    "iWasDead": false,
-   "myDistance30sBefore": 1208
+   "myDistance30sBefore": 2916
   },
   {
    "t": "25:06",
    "name": "바론",
    "ours": true,
    "iWasDead": false,
-   "myDistance30sBefore": 548
+   "myDistance30sBefore": 853
   },
   {
    "t": "27:23",
    "name": "화염 드래곤",
    "ours": true,
    "iWasDead": false,
-   "myDistance30sBefore": 3600
+   "myDistance30sBefore": 4692
   },
   {
    "t": "31:24",
    "name": "바론",
    "ours": true,
    "iWasDead": false,
-   "myDistance30sBefore": 1286
+   "myDistance30sBefore": 1220
   },
   {
    "t": "33:41",
    "name": "장로 드래곤",
    "ours": true,
    "iWasDead": false,
-   "myDistance30sBefore": 5732
+   "myDistance30sBefore": 5731
   }
  ],
  "buildings": [
@@ -1988,20 +1987,30 @@
    "13": true,
    "14": true
   },
-  "supportBotShare": null,
+  "supportBotShare": {
+   "2~3": 1.0,
+   "3~4": 0.6,
+   "4~5": 1.0,
+   "5~6": 1.0,
+   "6~7": 0.78,
+   "7~8": 0.87,
+   "8~9": 1.0,
+   "9~10": 0.68,
+   "10~11": 1.0,
+   "11~12": 0.95,
+   "12~13": 0.72,
+   "13~14": 1.0
+  },
   "supportShareMin": 0.5,
   "csWithSupport": {
-   "me": 65,
-   "opp": 65
+   "me": 100,
+   "opp": 95
   },
   "csWithoutSupport": {
-   "me": 35,
-   "opp": 30
+   "me": 0,
+   "opp": 0
   },
-  "supportAwayRanges": [
-   "6~8분",
-   "11~13분"
-  ],
+  "supportAwayRanges": [],
   "botAdcKills": {
    "opp": 3,
    "me": 1,
@@ -2027,7 +2036,7 @@
    ]
   }
  },
- "positionSource": "minute",
+ "positionSource": "replay",
  "benchmark": {
   "available": true,
   "games": 101,
