@@ -734,9 +734,9 @@
     {
      "who": "제드(적)",
      "role": "미드",
-     "minuteMark": "12:00",
-     "wasAt": "미드 라인",
-     "distance": 5217
+     "minuteMark": "12:24",
+     "wasAt": "아래쪽 강가(드래곤 쪽)",
+     "distance": 3211
     }
    ],
    "damage": [
@@ -883,19 +883,18 @@
    "assists": [
     "나미(적)"
    ],
-   "alliesNear": [
-    "라칸(아군)"
-   ],
+   "alliesNear": [],
    "enemiesNear": [
+    "모데카이저(적)",
     "리 신(적)"
    ],
    "roams": [
     {
      "who": "리 신(적)",
      "role": "정글",
-     "minuteMark": "17:00",
-     "wasAt": "아래쪽 강가(드래곤 쪽)",
-     "distance": 2331
+     "minuteMark": "16:35",
+     "wasAt": "우리 위쪽 정글",
+     "distance": 9517
     }
    ],
    "damage": [
@@ -1036,22 +1035,31 @@
    "assists": [
     "제드(적)"
    ],
-   "alliesNear": [],
-   "enemiesNear": [],
+   "alliesNear": [
+    "비에고(아군)",
+    "라칸(아군)"
+   ],
+   "enemiesNear": [
+    "모데카이저(적)",
+    "리 신(적)",
+    "제드(적)",
+    "카이사(적)",
+    "나미(적)"
+   ],
    "roams": [
     {
      "who": "리 신(적)",
      "role": "정글",
-     "minuteMark": "19:00",
+     "minuteMark": "18:55",
      "wasAt": "우리 위쪽 정글",
-     "distance": 6450
+     "distance": 6618
     },
     {
      "who": "제드(적)",
      "role": "미드",
-     "minuteMark": "19:00",
+     "minuteMark": "18:55",
      "wasAt": "상대 위쪽 정글",
-     "distance": 4929
+     "distance": 4820
     }
    ],
    "damage": [
@@ -1193,19 +1201,22 @@
     "제드(적)"
    ],
    "alliesNear": [
-    "럼블(아군)"
+    "비에고(아군)",
+    "카사딘(아군)",
+    "라칸(아군)"
    ],
    "enemiesNear": [
     "모데카이저(적)",
+    "제드(적)",
     "카이사(적)"
    ],
    "roams": [
     {
      "who": "제드(적)",
      "role": "미드",
-     "minuteMark": "20:00",
-     "wasAt": "블루팀 본진",
-     "distance": 13611
+     "minuteMark": "20:12",
+     "wasAt": "미드 라인",
+     "distance": 9237
     }
    ],
    "damage": [
@@ -1344,21 +1355,21 @@
    "assists": [],
    "alliesNear": [
     "럼블(아군)",
-    "비에고(아군)",
     "라칸(아군)"
    ],
    "enemiesNear": [
     "모데카이저(적)",
     "제드(적)",
-    "카이사(적)"
+    "카이사(적)",
+    "나미(적)"
    ],
    "roams": [
     {
      "who": "모데카이저(적)",
      "role": "탑",
-     "minuteMark": "26:00",
-     "wasAt": "우리 위쪽 정글",
-     "distance": 128
+     "minuteMark": "25:34",
+     "wasAt": "탑 라인",
+     "distance": 1526
     }
    ],
    "damage": [
@@ -1514,7 +1525,7 @@
    "name": "화염 드래곤",
    "ours": true,
    "iWasDead": false,
-   "myDistance30sBefore": 3162
+   "myDistance30sBefore": 3034
   },
   {
    "t": "9:51",
@@ -1542,14 +1553,14 @@
    "name": "화학공학 드래곤",
    "ours": false,
    "iWasDead": false,
-   "myDistance30sBefore": 10934
+   "myDistance30sBefore": 3298
   },
   {
    "t": "17:53",
    "name": "바다 드래곤",
    "ours": false,
    "iWasDead": false,
-   "myDistance30sBefore": 3042
+   "myDistance30sBefore": null
   },
   {
    "t": "19:45",
@@ -1563,7 +1574,7 @@
    "name": "바다 드래곤",
    "ours": false,
    "iWasDead": false,
-   "myDistance30sBefore": 4678
+   "myDistance30sBefore": 3800
   }
  ],
  "buildings": [
@@ -1902,18 +1913,31 @@
    "13": true,
    "14": true
   },
-  "supportBotShare": null,
+  "supportBotShare": {
+   "2~3": 1.0,
+   "3~4": 1.0,
+   "4~5": 1.0,
+   "5~6": 1.0,
+   "6~7": 0.7,
+   "7~8": 1.0,
+   "8~9": 0.92,
+   "9~10": 0.0,
+   "10~11": 0.38,
+   "11~12": 0.68,
+   "12~13": 0.77,
+   "13~14": 0.63
+  },
   "supportShareMin": 0.5,
   "csWithSupport": {
-   "me": 67,
-   "opp": 48
+   "me": 86,
+   "opp": 73
   },
   "csWithoutSupport": {
-   "me": 38,
-   "opp": 36
+   "me": 19,
+   "opp": 11
   },
   "supportAwayRanges": [
-   "8~13분"
+   "9~11분"
   ],
   "botAdcKills": {
    "opp": 0,
@@ -1927,7 +1951,7 @@
    ]
   }
  },
- "positionSource": "minute",
+ "positionSource": "replay",
  "benchmark": {
   "available": true,
   "games": 71,
