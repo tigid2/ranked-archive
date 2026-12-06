@@ -705,7 +705,8 @@
     "세라핀(아군)"
    ],
    "enemiesNear": [
-    "케이틀린(적)"
+    "케이틀린(적)",
+    "룰루(적)"
    ],
    "roams": [],
    "damage": [
@@ -852,9 +853,9 @@
     {
      "who": "나피리(적)",
      "role": "정글",
-     "minuteMark": "14:00",
+     "minuteMark": "13:31",
      "wasAt": "바텀 라인",
-     "distance": 265
+     "distance": 5538
     }
    ],
    "damage": [
@@ -975,10 +976,9 @@
    "killer": "사일러스(적)",
    "assists": [],
    "alliesNear": [
-    "아칼리(아군)"
+    "갈리오(아군)"
    ],
    "enemiesNear": [
-    "나피리(적)",
     "사일러스(적)"
    ],
    "roams": [
@@ -986,8 +986,8 @@
      "who": "사일러스(적)",
      "role": "미드",
      "minuteMark": "15:00",
-     "wasAt": "상대 아래쪽 정글",
-     "distance": 7351
+     "wasAt": "레드팀 본진",
+     "distance": 7853
     }
    ],
    "damage": [
@@ -1181,7 +1181,7 @@
    "name": "바람 드래곤",
    "ours": true,
    "iWasDead": false,
-   "myDistance30sBefore": 2001
+   "myDistance30sBefore": 2098
   },
   {
    "t": "10:54",
@@ -1209,7 +1209,7 @@
    "name": "화염 드래곤",
    "ours": true,
    "iWasDead": false,
-   "myDistance30sBefore": 3455
+   "myDistance30sBefore": 2771
   },
   {
    "t": "18:52",
@@ -1223,7 +1223,7 @@
    "name": "바론",
    "ours": true,
    "iWasDead": false,
-   "myDistance30sBefore": 10391
+   "myDistance30sBefore": 1142
   }
  ],
  "buildings": [
@@ -1518,18 +1518,31 @@
    "13": true,
    "14": true
   },
-  "supportBotShare": null,
+  "supportBotShare": {
+   "2~3": 1.0,
+   "3~4": 1.0,
+   "4~5": 0.65,
+   "5~6": 1.0,
+   "6~7": 1.0,
+   "7~8": 1.0,
+   "8~9": 0.48,
+   "9~10": 0.55,
+   "10~11": 0.97,
+   "11~12": 0.62,
+   "12~13": 1.0,
+   "13~14": 1.0
+  },
   "supportShareMin": 0.5,
   "csWithSupport": {
-   "me": 71,
-   "opp": 72
+   "me": 91,
+   "opp": 89
   },
   "csWithoutSupport": {
-   "me": 28,
-   "opp": 24
+   "me": 8,
+   "opp": 7
   },
   "supportAwayRanges": [
-   "8~11분"
+   "8~9분"
   ],
   "botAdcKills": {
    "opp": 0,
@@ -1543,7 +1556,7 @@
    ]
   }
  },
- "positionSource": "minute",
+ "positionSource": "replay",
  "benchmark": {
   "available": false,
   "reason": "이 챔피언의 기준 데이터가 아직 없어요."
