@@ -2,7 +2,22 @@
 사용: python3 tools/report/check_page.py <경기ID>  [확인할 글자 ...]
 피드백 파일의 keyFixes 제목은 저절로 확인해요. 문제가 없으면 마지막 줄이 "확인 끝: 문제 없음"이에요."""
 import json, os, sys
+import shutil
 from playwright.sync_api import sync_playwright
+
+
+def launch(pw):
+    # 새 작업 공간에서는 playwright 브라우저를 못 받을 때가 있어서(cdn 403, 12-07) 이미 깔린 크롬을 차례로 찾아요.
+    tries = [os.environ.get("CHROME"), None, shutil.which("google-chrome"), shutil.which("chromium"), "/opt/pw-browsers/chromium"]
+    err = None
+    for path in tries:
+        if path is not None and not (path and os.path.exists(path)):
+            continue
+        try:
+            return pw.chromium.launch(executable_path=path)
+        except Exception as e:  # 다음 후보로
+            err = e
+    raise err
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 mid = sys.argv[1]
@@ -15,7 +30,7 @@ for fp in (os.path.join(HERE, "private-feedback", mid + ".json"), os.path.join(H
         break
 
 with sync_playwright() as pw:
-    b = pw.chromium.launch()
+    b = launch(pw)
     pg = b.new_page(viewport={"width": 1600, "height": 1000})
     errs = []
     pg.on("console", lambda m: m.type == "error" and errs.append(m.text))

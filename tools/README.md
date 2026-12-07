@@ -46,6 +46,8 @@ python3 tools/report/fb_brief.py KR_8448036968            # 피드백 쓰기 전
 bash tools/report/make_report.sh KR_8448036968            # 피드백까지 넣은 뒤 데이터+화면 빌드+한 파일 리포트를 한 번에
 bash tools/report/prep.sh [KR_...]                        # 리포트 준비 한 번에: 데이터 + 피드백용 요약 + 필요한 규칙 장 출력, 화면 빌드는 뒤에서 미리 (11-22)
 bash tools/report/finish.sh KR_...                        # 피드백을 쓴 뒤 마무리 한 번에: 검사, 한 파일 리포트, 글자/오류 확인, PC 저장용 사본
+bash tools/report/finish.sh KR_... <<'EOF' {JSON} EOF     # 12-07: 피드백 JSON을 바로 넘기면 파일 쓰기까지 한 번에
+python3 tools/report/autofill.py KR_...                  # 12-07: 룬, 소환사 주문, 아이템 완성 시각, 죽음 근거 중 빈 칸만 데이터로 채움(finish.sh가 불러요)
 python3 tools/report/report_data.py --lab KR_8448036968   # 실험 리포트 데이터 → tools/report/lab-data/ (저장소에 안 올림)
 python3 tools/report/single.py KR_8448036968 --lab        # 실험 리포트 한 파일 → tools/report/KR_8448036968_lab_single.html (artifact로만 봐요)
 python3 tools/report/single.py KR_8468231691 --draft      # 01~07 새 배치 시안(01, 02는 web/src/lab/Draft.jsx, 03~07은 DraftRest.jsx, 11-24) → tools/report/KR_8468231691_draft_single.html (artifact로만 봐요, 데이터는 본 리포트 그대로)
