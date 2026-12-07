@@ -13,16 +13,21 @@
 9. **디자인 요소를 더하거나 바꿀 때는 먼저 `tools/report/report.css` 맨 위 디자인 시스템 설명과 기존 부품(`.panel`, `.chip`, `.dno`, `.d3-nextbox`)을 보고 그것으로 만들어요.** 각진 모서리, 그림자 없음, 빨강은 죽음에만 써요. 둥근 캡슐, 한쪽 세로 강조선, 흐리게/연한 테두리 같은 새 변형을 만들지 않아요(11-22 사용자 지적).
 10. **글은 주어를 살린 완전한 문장으로 써요.** "자세한 건 04에 있어요"처럼 다른 칸을 가리키기만 하는 줄임말을 쓰지 않아요. 제목도 무엇을 하라는지 읽히게 써요(11-22 사용자 지적).
 
-## 리포트 만들기 순서 (명령 4번, 11-22)
+## 리포트 만들기 순서 (명령 3번, 12-07)
 단계(도구 호출) 하나마다 기본 지침을 통째로 다시 읽어서, 단계 수가 토큰과 시간을 가장 많이 좌우해요. 아래 순서를 늘리지 않아요.
-1. **준비 한 번:** `git clone -q --depth 20 https://github.com/tigid2/ranked-archive.git && cd ranked-archive && sed -n '/^## 항상/,/^롤 솔로/p' AGENTS.md && bash tools/report/prep.sh [ID]` — 이 출력 하나에 최신 판 ID, 공개 여부, 리플레이 위치 유무, artifact 제목, 피드백용 요약, 그 판 역할에 맞는 규칙 장이 다 있어요. `rules.md`, 요약 파일, 화면 코드(`web/src/`)를 따로 읽지 않아요. 화면 빌드는 prep.sh가 뒤에서 미리 해요.
-2. **피드백 쓰기 한 번:** 출력 끝에 적힌 경로(비공개 판은 `tools/report/private-feedback/<ID>.json`)에 Write로 써요. 고칠 게 생겨도 sed로 따로 고치지 말고 처음부터 맞게 써요.
-3. **마무리 한 번:** `bash tools/report/finish.sh <ID>` — 검사, 데이터, 한 파일 리포트, 글자/오류 확인, PC 저장용 사본까지 해요. 마지막 줄이 "확인 끝: 문제 없음"이 아니면 그때만 고쳐요.
-4. **올리기 한 번(동시에):** `publish_files`(새 판은 slug 없이, 제목은 finish.sh가 알려 준 것) + 비공개 판은 `device_commit_files`로 finish.sh가 알려 준 PC 경로에 저장. PC 폴더가 연결돼 있지 않으면 시작할 때 폴더 허용을 한 번에 부탁해요.
+1. **준비 한 번:** `git clone -q --depth 20 https://github.com/tigid2/ranked-archive.git && cd ranked-archive && sed -n '/^## 항상/,/^롤 솔로/p' AGENTS.md && bash tools/report/prep.sh [ID]` — 이 출력 하나에 최신 판 ID, 공개 여부, 리플레이 위치 유무, artifact 제목, 피드백용 요약, 그 판 역할에 맞는 규칙 장이 다 있어요. `rules.md`, 요약 파일, 화면 코드(`web/src/`)를 따로 읽지 않아요. 화면 빌드와 빠진 파이썬 부품 설치는 prep.sh가 뒤에서 미리 해요.
+2. **피드백 쓰기 + 마무리 한 번:** 피드백 JSON을 finish.sh에 바로 넘겨요. 파일 쓰기(공개 여부에 맞는 경로), 데이터로 정해지는 칸 자동 채우기, 검사, 데이터, 한 파일 리포트, 글자/오류 확인, PC 저장용 사본까지 한 번에 해요.
+   ```
+   bash tools/report/finish.sh <ID> <<'EOF'
+   { ...피드백 JSON... }
+   EOF
+   ```
+   마지막 줄 근처가 "확인 끝: 문제 없음"이 아니면 그때만 고쳐요. 고칠 게 생겨도 sed로 따로 고치지 말고 같은 명령으로 다시 넘겨요.
+3. **올리기 한 번(동시에):** `publish_files`(새 판은 slug 없이, 제목은 finish.sh가 알려 준 것) + 비공개 판은 `device_commit_files`로 finish.sh가 알려 준 PC 경로에 저장. PC 폴더가 연결돼 있지 않으면 시작할 때 폴더 허용을 한 번에 부탁해요.
 - 다시 만들기(이미 올린 판)만 `list_artifacts`로 slug를 찾고 `get_artifact`, `list_files` 뒤에 올려요.
 - 메모리 파일과 프로젝트 요약 문서는 리포트만 만들 때 읽지 않아요.
 - 이 형식만 보고 쓰고, 화면 코드(`web/src/`)를 찾아보지 않아요.
-- 피드백 파일 형식: `summary`, `keyFixes[{title, body}]`(2개), `checklist[{mark: good|mid|bad|memo, name, why}]`(원딜 9개, 이름은 rules.md 체크리스트 그대로), `laneText`, `moments[{t, text, key?, crit?: good|bad}]`(crit 색 글씨는 판을 가른 아주 큰 이득/손해에만, 한 판에 0~2개), `deathPattern{tag, title, count: "4번 중 3번", times, next}`(brief "유형별 개수"에서 3번 이상 또는 3번 중 2번인 유형이 있을 때만, 없으면 빼요), `keyDeaths[{t, tag, what, evidence, next}]`(모든 죽음을 여기에, 상황/근거/개선점 셋 다 써요. 11-22 사용자), `otherDeaths{}`(비워 둬요), tag는 brief 유형 중 하나, `build{아이템, 룬, 소환사 주문, gapAfter}`, `takeaway`, `memo{principle, kept, scene, questions[{q, a}], free}`, `swings{"0": 글}`(키는 brief "변곡" 줄의 시작 분을 글자로, 예: "0", "25"), `focus`.
+- 피드백 파일 형식: `summary`, `keyFixes[{title, body}]`(2개), `checklist[{mark: good|mid|bad|memo, name, why}]`(원딜 9개, 이름은 rules.md 체크리스트 그대로), `laneText`, `moments[{t, text, key?, crit?: good|bad}]`(crit 색 글씨는 판을 가른 아주 큰 이득/손해에만, 한 판에 0~2개), `deathPattern{tag, title, count: "4번 중 3번", times, next}`(brief "유형별 개수"에서 3번 이상 또는 3번 중 2번인 유형이 있을 때만, 없으면 빼요), `keyDeaths[{t, tag, what, next, evidence?}]`(모든 죽음을 여기에, 상황/개선점은 꼭 써요. 11-22 사용자. 12-07: 근거는 비워 두면 autofill.py가 직전에 보인 위치, 체력이 빠진 속도, 가장 큰 피해, 근처 숫자, 스펠로 채워요. 데이터에 없는 근거가 중요할 때만 evidence를 직접 써요), `otherDeaths{}`(비워 둬요), tag는 brief 유형 중 하나, `build{아이템판단, gapAfter}`(12-07: 아이템 완성 시각, 룬, 소환사 주문 사실은 `tools/report/autofill.py`가 채워요. 아이템판단에는 판단 문장만 쓰고, 룬이나 소환사 주문에 할 말이 있을 때만 `룬`, `소환사 주문`을 직접 써요), `takeaway`, `memo{principle, kept, scene, questions[{q, a}], free}`, `swings{"0": 글}`(키는 brief "변곡" 줄의 시작 분을 글자로, 예: "0", "25"), `focus`.
 
 롤 솔로 랭크 한 판마다 자세한 피드백을 만들어 쌓는 개인 프로젝트예요. 사용자는 플래티넘 원딜, 1차 목표는 에메랄드예요.
 
