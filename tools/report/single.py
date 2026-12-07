@@ -14,6 +14,8 @@ from concurrent.futures import ThreadPoolExecutor
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.normpath(os.path.join(HERE, "..", ".."))
 APP = os.path.join(ROOT, "web", "dist-single", "index.html")
+# PC처럼 node가 없는 곳에서는 워크플로 "리포트 만들기"가 미리 빌드해 올린 사본을 써요(12-07, 경량 리포트 도구)
+APP_PREBUILT = os.path.join(ROOT, "tools", "report", "template", "app_single.html")
 CACHE = os.path.join(HERE, "img")  # .gitignore에 들어 있어요
 MIRROR = "https://raw.githubusercontent.com/noxelisdev/LoL_DDragon/master/"
 FONT_DIR = os.path.join(ROOT, "tools", "fonts")
@@ -101,9 +103,10 @@ def font_faces(text):
 
 def main(mid, out=None, lab=False, draft=False, compare=False):
     os.makedirs(CACHE, exist_ok=True)
-    if not os.path.exists(APP):
+    path = APP if os.path.exists(APP) else APP_PREBUILT
+    if not os.path.exists(path):
         sys.exit("web/dist-single/index.html이 없어요. 먼저 (cd web && npm run build:single) 을 실행해 주세요.")
-    app = open(APP, encoding="utf-8").read()
+    app = open(path, encoding="utf-8").read()
     src = os.path.join(HERE, "lab-data") if lab else os.path.join(ROOT, "docs", "report-data")  # 실험 데이터는 report_data.py --lab 이 만들어요
     if not lab and not os.path.exists(os.path.join(src, mid + ".json")):
         src = os.path.join(HERE, "private-data")  # 비공개 판(public.json에 없는 판)

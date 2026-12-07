@@ -74,6 +74,7 @@ DEFAULT_CONFIG = {
     "minimap_checks_per_second": 1,
     "minimap_fight_checks_per_second": 1,   # 11-22부터 쓰지 않아요(겹칠 때도 1초에 1번). 아래 MM_FIGHT_FAST 참고
     "minimap_side": "right",
+    "report_repo": "",   # 12-07: PC 저장소 사본 경로를 넣으면 게임이 끝난 뒤 경량 리포트 도우미(tools/lite/after_game.py)를 켜요
 }
 
 STEP = 0.1            # 기본 반복 간격(초). 이 간격마다 할 일이 있는지만 확인해요
@@ -1704,8 +1705,24 @@ def upload_pending(cfg):
             gh_request("POST", f"/repos/{repo}/actions/workflows/update.yml/dispatches", token,
                        {"ref": "main", "inputs": {"wait": "true"}})
             log("'경기 기록 갱신'을 실행했어요. 2~5분 뒤에 페이지에 올라와요.")
+            start_report_helper(cfg)
         except Exception as e:
             log(f"갱신 실행 실패({e}). 깃허브 Actions에서 직접 눌러 주세요.")
+
+
+def start_report_helper(cfg):
+    """12-07: 경량 리포트 도우미를 따로 켜요. 갱신이 끝나면 붙여넣을 글을 클립보드에 넣고, Claude 답을 복사하면 리포트를 열어요.
+    따로 돌아서 여기서 문제가 생겨도 기록 프로그램은 그대로예요."""
+    repo = (cfg.get("report_repo") or "").strip()
+    path = os.path.join(repo, "tools", "lite", "after_game.py") if repo else ""
+    if not path or not os.path.exists(path):
+        return
+    try:
+        import subprocess
+        subprocess.Popen([sys.executable, path], cwd=repo, creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))
+        log("리포트 도우미를 켰어요. 갱신이 끝나면 알림이 떠요.")
+    except Exception as e:
+        log(f"리포트 도우미를 켜지 못했어요({e}).")
 
 
 def start_replay_worker(after_game):
