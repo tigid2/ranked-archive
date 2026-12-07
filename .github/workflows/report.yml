@@ -47,11 +47,19 @@ jobs:
           npm ci
           npm run build
 
+      # 12-07: PC의 경량 리포트 도구(tools/lite/)가 node 없이 한 파일 리포트를 만들 수 있게 한 파일 화면도 저장해요
+      - name: 한 파일 화면 사본
+        working-directory: web
+        run: |
+          npm run build:single
+          mkdir -p ../tools/report/template
+          cp dist-single/index.html ../tools/report/template/app_single.html
+
       - name: 바뀐 것 저장
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A analysis raw docs/report-data docs/report
+          git add -A analysis raw docs/report-data docs/report tools/report/template
           if git diff --cached --quiet; then
             echo "새로 저장할 내용이 없어요."
           else
