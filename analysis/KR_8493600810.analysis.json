@@ -684,8 +684,11 @@
     "오공(적)",
     "쓰레쉬(적)"
    ],
-   "alliesNear": [],
+   "alliesNear": [
+    "이즈리얼(아군)"
+   ],
    "enemiesNear": [
+    "오공(적)",
     "카이사(적)",
     "쓰레쉬(적)"
    ],
@@ -693,9 +696,9 @@
     {
      "who": "오공(적)",
      "role": "정글",
-     "minuteMark": "3:00",
-     "wasAt": "상대 아래쪽 정글",
-     "distance": 2170
+     "minuteMark": "3:05",
+     "wasAt": "아래쪽 강가(드래곤 쪽)",
+     "distance": 1650
     }
    ],
    "damage": [
@@ -846,8 +849,11 @@
    "assists": [
     "쓰레쉬(적)"
    ],
-   "alliesNear": [],
+   "alliesNear": [
+    "이즈리얼(아군)"
+   ],
    "enemiesNear": [
+    "카이사(적)",
     "쓰레쉬(적)"
    ],
    "roams": [],
@@ -992,15 +998,21 @@
     "카이사(적)",
     "쓰레쉬(적)"
    ],
-   "alliesNear": [],
-   "enemiesNear": [],
+   "alliesNear": [
+    "바이(아군)",
+    "이즈리얼(아군)"
+   ],
+   "enemiesNear": [
+    "오공(적)",
+    "쓰레쉬(적)"
+   ],
    "roams": [
     {
      "who": "오공(적)",
      "role": "정글",
-     "minuteMark": "12:00",
+     "minuteMark": "12:01",
      "wasAt": "아래쪽 강가(드래곤 쪽)",
-     "distance": 3348
+     "distance": 3699
     }
    ],
    "damage": [
@@ -1150,7 +1162,9 @@
     "리븐(아군)"
    ],
    "enemiesNear": [
-    "오공(적)"
+    "모데카이저(적)",
+    "오공(적)",
+    "카이사(적)"
    ],
    "roams": [
     {
@@ -1158,14 +1172,14 @@
      "role": "정글",
      "minuteMark": "19:00",
      "wasAt": "아래쪽 강가(드래곤 쪽)",
-     "distance": 5660
+     "distance": 5607
     },
     {
      "who": "모데카이저(적)",
      "role": "탑",
      "minuteMark": "19:00",
      "wasAt": "미드 라인",
-     "distance": 6892
+     "distance": 7130
     }
    ],
    "damage": [
@@ -1326,18 +1340,20 @@
    "assists": [],
    "alliesNear": [
     "리븐(아군)",
-    "아리(아군)"
+    "아리(아군)",
+    "이즈리얼(아군)"
    ],
    "enemiesNear": [
+    "모데카이저(적)",
     "카이사(적)"
    ],
    "roams": [
     {
      "who": "모데카이저(적)",
      "role": "탑",
-     "minuteMark": "20:00",
+     "minuteMark": "20:02",
      "wasAt": "탑 라인",
-     "distance": 2227
+     "distance": 2192
     }
    ],
    "damage": [
@@ -1483,16 +1499,16 @@
     {
      "who": "블라디미르(적)",
      "role": "미드",
-     "minuteMark": "23:00",
-     "wasAt": "바텀 라인",
-     "distance": 5556
+     "minuteMark": "23:25",
+     "wasAt": "우리 본진",
+     "distance": 2493
     },
     {
      "who": "오공(적)",
      "role": "정글",
-     "minuteMark": "23:00",
-     "wasAt": "상대 아래쪽 정글",
-     "distance": 11877
+     "minuteMark": "23:25",
+     "wasAt": "우리 아래쪽 정글",
+     "distance": 6554
     }
    ],
    "damage": [
@@ -1675,7 +1691,7 @@
    "name": "화염 드래곤",
    "ours": true,
    "iWasDead": false,
-   "myDistance30sBefore": 9559
+   "myDistance30sBefore": 3729
   },
   {
    "t": "16:08",
@@ -1689,14 +1705,14 @@
    "name": "대지 드래곤",
    "ours": false,
    "iWasDead": false,
-   "myDistance30sBefore": 906
+   "myDistance30sBefore": 3056
   },
   {
    "t": "21:45",
    "name": "바론",
    "ours": false,
    "iWasDead": false,
-   "myDistance30sBefore": 4869
+   "myDistance30sBefore": 8415
   }
  ],
  "buildings": [
@@ -2050,5 +2066,5 @@
   "15": 9,
   "20": 5
  },
- "positionSource": "minute"
+ "positionSource": "replay"
 }
