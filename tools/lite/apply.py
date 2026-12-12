@@ -15,7 +15,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from common import ROOT, OUT, WORKFILES, WIN, NOWIN, clip_get, clip_set, fb_path, is_public, my_role, open_file, run
 
 CHECK_BOTTOM = ["의미 없는 죽음 줄이기", "지도 보며 적 위치 생각하기", "성장 챙기기", "기본기 CS/챔피언",
-                "백업 없이 앞서지 않기", "오브젝트 전 준비", "핑으로 소통하기", "킬각/데스각 재기", "유불리에 따른 운영"]
+                "백업 없이 앞서지 않기", "오브젝트 전 준비", "핑으로 소통하기", "싸울지 물러날지 판단하기", "유불리에 따른 운영"]
 
 
 def last_packed():
