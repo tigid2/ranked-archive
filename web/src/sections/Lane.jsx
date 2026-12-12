@@ -38,7 +38,7 @@ export default function Lane({ d, fb }) {
             {L.first2 != null && <div><span className="label">2레벨 선점</span><b className={L.first2 ? 'me-name' : ''}>{L.first2 ? me : opp}</b></div>}
             {bk ? (
               <div>
-                <span className="label" title="14분까지 바텀 근처에서 원딜이 죽은 횟수. 서폿이 막타를 친 것도 셉니다.">바텀 원딜 킬</span>
+                <span className="label" title="14분까지 바텀 근처에서 원딜이 죽은 횟수. 서폿이 마지막 공격을 한 것도 세요.">바텀 원딜 킬</span>
                 <b className={cx('num', bk.opp > bk.me && 'pos')}>{bk.opp} : {bk.me}</b>
               </div>
             ) : (
