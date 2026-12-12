@@ -61,7 +61,7 @@ export function StyleCard({ S, d }) {
 
 export function PhaseCard({ L, d }) {
   return (
-    <Card title="구간별 성적" sub="어느 구간에서 벌어지고 어느 구간에서 따라잡았는지 한 줄씩 보여 줘요." wide>
+    <Card title="구간별 성적" sub="구간마다 차이가 벌어졌는지, 따라잡았는지 보여 줘요." wide>
       <div className="table-wrap">
         <table className="tbl lab-tbl">
           <thead><tr><th>구간</th><th>{d.opp.n}와 골드 차이 변화</th><th>팀 골드 차이 변화</th><th>CS (나 : 상대)</th><th>내 킬/죽음/도움</th><th>팀 킬 : 데스</th></tr></thead>

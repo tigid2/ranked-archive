@@ -36,7 +36,7 @@ export function BuildCardV2({ S, L, d }) {
         <div className={cx('b2-v', v.choiceOk ? 'is-ok' : 'is-warn')}><span className="label">고른 아이템</span><b>{v.pick}</b></div>
         <div className={cx('b2-v', v.isLate ? 'is-warn' : 'is-ok')}><span className="label">완성 속도</span><b>{v.speed}</b></div>
       </div>
-      {v.isLate && v.choiceOk && <p className="b2-hint">빌드 선택보다 <b>골드를 버는 속도</b>가 문제였을 수 있어요. 02 흐름의 CS, 골드 차이에서 어느 구간부터 벌어졌는지 확인해 보세요.</p>}
+      {v.isLate && v.choiceOk && <p className="b2-hint">아이템은 많이 가는 쪽으로 골랐는데 완성이 늦었어요. 아이템보다 <b>골드를 버는 속도</b>가 늦었을 수 있어요.</p>}
       <div className="b2-tl">
         <div className="b2-axis"><span />{<div className="b2-ticks">{ticks.map((m) => <span key={m} style={{ left: x(m * 60) }}>{m}분</span>)}</div>}</div>
         {rows.map((r) => {

@@ -104,7 +104,7 @@ def spells_text(rep):
         by = {}
         for t, n in held:
             by.setdefault(n, []).append(t)
-        out += " " + " ".join(f"{', '.join(ts)}에는 {josa(n, ('을', '를'))} 들고 죽었어요." for n, ts in by.items())
+        out += " " + " ".join(f"{', '.join(ts)}에는 {josa(n, ('을', '를'))} 쓰지 않고 죽었어요." for n, ts in by.items())
     return out
 
 
@@ -138,7 +138,7 @@ def death_evidence(x, live_death):
     if held:
         parts.append(f"나는 {josa(', '.join(held), ('을', '를'))} 쓰지 못한 채 죽었어요.")
     if down:
-        parts.append(f"{josa(', '.join(down), ('은', '는'))} 이미 빠져 있었어요.")
+        parts.append(f"{josa(', '.join(down), ('은', '는'))} 이미 쓴 뒤라 없었어요.")
     if (rc.get("me") or {}).get("v"):
         parts.append(f"나는 이 싸움에서 {rc['me']['v']:,} 피해를 넣었어요.")
     return " ".join(parts)
