@@ -31,6 +31,8 @@ PY
     MIDDLE)  awk '/^### 미드/{on=1;print;next} /^###? /{on=0} on' knowledge/rules.md ;;
     UTILITY) awk '/^### 서폿/{on=1;print;next} /^###? /{on=0} on' knowledge/rules.md ;;
   esac
+  echo; echo "======== 쓰지 않는 표현 (tools/report/phrases.json, 마무리 검사에서 걸러요) ========"
+  python3 -c "import json;[print('X', x['bad'], '→', x['good']) for x in json.load(open('tools/report/phrases.json'))['list']]"
   PUB=$(python3 -c "import json,sys;print(sys.argv[1] in json.load(open('tools/report/public.json'))['public'])" "$ID")
   echo; echo "======== 다음 ========"
   if [ "$PUB" = True ]; then FB="feedback/$ID.json"; else FB="tools/report/private-feedback/$ID.json"; fi
