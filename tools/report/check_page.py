@@ -46,6 +46,27 @@ if "·" in t:
     bad.append(f"가운뎃점 {t.count('·')}개, 첫 자리: {t[max(0, i - 30):i + 30]!r}")
 if errs:
     bad.append(f"오류 {len(errs)}개: {errs[:3]}")
+import re
+# 피드백 글(자동으로 채운 칸 포함)만 봐요. 화면의 고정 이름표는 보지 않아요.
+fbt = ""
+def _walk(x):
+    global fbt
+    if isinstance(x, dict):
+        for v in x.values(): _walk(v)
+    elif isinstance(x, list):
+        for v in x: _walk(v)
+    elif isinstance(x, str):
+        fbt += x + "\n"
+try:
+    _walk(fb)
+except NameError:
+    pass
+_ph = os.path.join(HERE, "phrases.json")
+if os.path.exists(_ph):
+    for ph in json.load(open(_ph, encoding="utf-8"))["list"]:
+        m = re.search(ph["bad"], fbt)
+        if m:
+            bad.append(f"어색한 표현 {m.group(0)!r} → {ph['good']} ({ph['why']}), 자리: {fbt[max(0, m.start() - 25):m.end() + 25]!r}")
 miss = [w for w in want if w not in t]
 if miss:
     bad.append(f"화면에 없는 글자: {miss}")
