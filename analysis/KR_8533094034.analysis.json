@@ -1,0 +1,1971 @@
+{
+ "matchId": "KR_8533094034",
+ "version": "16.24.846.9498",
+ "durationSec": 1495,
+ "win": false,
+ "champion": "징크스",
+ "position": "원딜",
+ "opponent": "코그모",
+ "duo": "룰루",
+ "enemyDuo": "밀리오",
+ "basic": {
+  "kda": [
+   3,
+   3,
+   3
+  ],
+  "cs": 190,
+  "csPerMin": 7.6,
+  "gold": 11069,
+  "goldPerMin": 444,
+  "damage": 21912,
+  "damageShare": 29,
+  "damageTaken": 14076,
+  "killParticipation": 33,
+  "vision": 17,
+  "wardsPlaced": 8,
+  "wardsKilled": 2,
+  "controlWards": 0,
+  "turretDamage": 5298,
+  "cs10": 58,
+  "soloKills": 1,
+  "skillshotsHit": 39,
+  "skillshotsDodged": 33,
+  "maxCsAdvantage": 44,
+  "teamDamagePct": 0.29190178657065746
+ },
+ "teams": [
+  {
+   "team": "우리",
+   "pos": "탑",
+   "champ": "크산테",
+   "me": false,
+   "kda": [
+    2,
+    5,
+    2
+   ],
+   "cs": 142,
+   "gold": 7636,
+   "damage": 13943,
+   "vision": 10
+  },
+  {
+   "team": "우리",
+   "pos": "정글",
+   "champ": "자크",
+   "me": false,
+   "kda": [
+    4,
+    8,
+    4
+   ],
+   "cs": 119,
+   "gold": 9349,
+   "damage": 15901,
+   "vision": 19
+  },
+  {
+   "team": "우리",
+   "pos": "미드",
+   "champ": "야스오",
+   "me": false,
+   "kda": [
+    8,
+    9,
+    1
+   ],
+   "cs": 173,
+   "gold": 10495,
+   "damage": 17321,
+   "vision": 6
+  },
+  {
+   "team": "우리",
+   "pos": "원딜",
+   "champ": "징크스",
+   "me": true,
+   "kda": [
+    3,
+    3,
+    3
+   ],
+   "cs": 190,
+   "gold": 11069,
+   "damage": 21912,
+   "vision": 17
+  },
+  {
+   "team": "우리",
+   "pos": "서폿",
+   "champ": "룰루",
+   "me": false,
+   "kda": [
+    1,
+    3,
+    3
+   ],
+   "cs": 13,
+   "gold": 6173,
+   "damage": 5991,
+   "vision": 41
+  },
+  {
+   "team": "상대",
+   "pos": "탑",
+   "champ": "나르",
+   "me": false,
+   "kda": [
+    3,
+    3,
+    9
+   ],
+   "cs": 181,
+   "gold": 9847,
+   "damage": 23997,
+   "vision": 16
+  },
+  {
+   "team": "상대",
+   "pos": "정글",
+   "champ": "리 신",
+   "me": false,
+   "kda": [
+    8,
+    3,
+    8
+   ],
+   "cs": 172,
+   "gold": 12197,
+   "damage": 17186,
+   "vision": 18
+  },
+  {
+   "team": "상대",
+   "pos": "미드",
+   "champ": "레넥톤",
+   "me": false,
+   "kda": [
+    13,
+    4,
+    1
+   ],
+   "cs": 244,
+   "gold": 14662,
+   "damage": 26665,
+   "vision": 16
+  },
+  {
+   "team": "상대",
+   "pos": "원딜",
+   "champ": "코그모",
+   "me": false,
+   "kda": [
+    4,
+    6,
+    8
+   ],
+   "cs": 146,
+   "gold": 9391,
+   "damage": 17970,
+   "vision": 15
+  },
+  {
+   "team": "상대",
+   "pos": "서폿",
+   "champ": "밀리오",
+   "me": false,
+   "kda": [
+    0,
+    2,
+    14
+   ],
+   "cs": 22,
+   "gold": 6700,
+   "damage": 5525,
+   "vision": 42
+  }
+ ],
+ "flow": [
+  {
+   "min": 0,
+   "teamGoldDiff": 0,
+   "gold": 500,
+   "cs": 0,
+   "level": 1,
+   "currentGold": 500,
+   "laneGoldDiff": 0,
+   "laneCsDiff": 0,
+   "laneXpDiff": 0,
+   "botGoldDiff": 0,
+   "roleGoldDiff": {
+    "top": 0,
+    "jg": 0,
+    "mid": 0,
+    "bot": 0
+   }
+  },
+  {
+   "min": 1,
+   "teamGoldDiff": 20,
+   "gold": 505,
+   "cs": 0,
+   "level": 1,
+   "currentGold": 5,
+   "laneGoldDiff": 0,
+   "laneCsDiff": 0,
+   "laneXpDiff": 0,
+   "botGoldDiff": 0,
+   "roleGoldDiff": {
+    "top": 0,
+    "jg": 0,
+    "mid": 20,
+    "bot": 0
+   }
+  },
+  {
+   "min": 2,
+   "teamGoldDiff": -2,
+   "gold": 808,
+   "cs": 11,
+   "level": 2,
+   "currentGold": 308,
+   "laneGoldDiff": 108,
+   "laneCsDiff": 6,
+   "laneXpDiff": 121,
+   "botGoldDiff": 108,
+   "roleGoldDiff": {
+    "top": -42,
+    "jg": -74,
+    "mid": 6,
+    "bot": 108
+   }
+  },
+  {
+   "min": 3,
+   "teamGoldDiff": 611,
+   "gold": 1296,
+   "cs": 20,
+   "level": 3,
+   "currentGold": 796,
+   "laneGoldDiff": 280,
+   "laneCsDiff": 5,
+   "laneXpDiff": 200,
+   "botGoldDiff": 660,
+   "roleGoldDiff": {
+    "top": -58,
+    "jg": -353,
+    "mid": 362,
+    "bot": 660
+   }
+  },
+  {
+   "min": 4,
+   "teamGoldDiff": 465,
+   "gold": 1533,
+   "cs": 25,
+   "level": 3,
+   "currentGold": 328,
+   "laneGoldDiff": 207,
+   "laneCsDiff": 1,
+   "laneXpDiff": -64,
+   "botGoldDiff": 547,
+   "roleGoldDiff": {
+    "top": -44,
+    "jg": -334,
+    "mid": 296,
+    "bot": 547
+   }
+  },
+  {
+   "min": 5,
+   "teamGoldDiff": 277,
+   "gold": 1873,
+   "cs": 38,
+   "level": 4,
+   "currentGold": 668,
+   "laneGoldDiff": 255,
+   "laneCsDiff": 4,
+   "laneXpDiff": 56,
+   "botGoldDiff": 591,
+   "roleGoldDiff": {
+    "top": -174,
+    "jg": -408,
+    "mid": 268,
+    "bot": 591
+   }
+  },
+  {
+   "min": 6,
+   "teamGoldDiff": 47,
+   "gold": 2148,
+   "cs": 41,
+   "level": 5,
+   "currentGold": 943,
+   "laneGoldDiff": 206,
+   "laneCsDiff": -3,
+   "laneXpDiff": -71,
+   "botGoldDiff": 555,
+   "roleGoldDiff": {
+    "top": -164,
+    "jg": -370,
+    "mid": 26,
+    "bot": 555
+   }
+  },
+  {
+   "min": 7,
+   "teamGoldDiff": 185,
+   "gold": 2342,
+   "cs": 45,
+   "level": 5,
+   "currentGold": 187,
+   "laneGoldDiff": 170,
+   "laneCsDiff": -5,
+   "laneXpDiff": -173,
+   "botGoldDiff": 537,
+   "roleGoldDiff": {
+    "top": -10,
+    "jg": -241,
+    "mid": -101,
+    "bot": 537
+   }
+  },
+  {
+   "min": 8,
+   "teamGoldDiff": -23,
+   "gold": 2552,
+   "cs": 50,
+   "level": 5,
+   "currentGold": 397,
+   "laneGoldDiff": 108,
+   "laneCsDiff": -9,
+   "laneXpDiff": -296,
+   "botGoldDiff": 441,
+   "roleGoldDiff": {
+    "top": -10,
+    "jg": -257,
+    "mid": -197,
+    "bot": 441
+   }
+  },
+  {
+   "min": 9,
+   "teamGoldDiff": 147,
+   "gold": 2797,
+   "cs": 55,
+   "level": 6,
+   "currentGold": 342,
+   "laneGoldDiff": 0,
+   "laneCsDiff": -14,
+   "laneXpDiff": -436,
+   "botGoldDiff": 273,
+   "roleGoldDiff": {
+    "top": 437,
+    "jg": -134,
+    "mid": -429,
+    "bot": 273
+   }
+  },
+  {
+   "min": 10,
+   "teamGoldDiff": 245,
+   "gold": 3124,
+   "cs": 65,
+   "level": 6,
+   "currentGold": 669,
+   "laneGoldDiff": 74,
+   "laneCsDiff": -10,
+   "laneXpDiff": -437,
+   "botGoldDiff": 348,
+   "roleGoldDiff": {
+    "top": 390,
+    "jg": -112,
+    "mid": -381,
+    "bot": 348
+   }
+  },
+  {
+   "min": 11,
+   "teamGoldDiff": -606,
+   "gold": 3491,
+   "cs": 73,
+   "level": 7,
+   "currentGold": 1036,
+   "laneGoldDiff": 305,
+   "laneCsDiff": -3,
+   "laneXpDiff": -235,
+   "botGoldDiff": 692,
+   "roleGoldDiff": {
+    "top": 371,
+    "jg": -477,
+    "mid": -1192,
+    "bot": 692
+   }
+  },
+  {
+   "min": 12,
+   "teamGoldDiff": -1550,
+   "gold": 3987,
+   "cs": 80,
+   "level": 7,
+   "currentGold": 132,
+   "laneGoldDiff": 386,
+   "laneCsDiff": -7,
+   "laneXpDiff": -403,
+   "botGoldDiff": 597,
+   "roleGoldDiff": {
+    "top": 296,
+    "jg": -798,
+    "mid": -1645,
+    "bot": 597
+   }
+  },
+  {
+   "min": 13,
+   "teamGoldDiff": -2050,
+   "gold": 4581,
+   "cs": 88,
+   "level": 8,
+   "currentGold": 726,
+   "laneGoldDiff": 765,
+   "laneCsDiff": -2,
+   "laneXpDiff": -254,
+   "botGoldDiff": 915,
+   "roleGoldDiff": {
+    "top": -71,
+    "jg": -903,
+    "mid": -1991,
+    "bot": 915
+   }
+  },
+  {
+   "min": 14,
+   "teamGoldDiff": -2583,
+   "gold": 4850,
+   "cs": 96,
+   "level": 8,
+   "currentGold": 995,
+   "laneGoldDiff": 460,
+   "laneCsDiff": 0,
+   "laneXpDiff": -243,
+   "botGoldDiff": 565,
+   "roleGoldDiff": {
+    "top": -32,
+    "jg": -1048,
+    "mid": -2068,
+    "bot": 565
+   }
+  },
+  {
+   "min": 15,
+   "teamGoldDiff": -3117,
+   "gold": 5672,
+   "cs": 101,
+   "level": 8,
+   "currentGold": 67,
+   "laneGoldDiff": 912,
+   "laneCsDiff": -6,
+   "laneXpDiff": -158,
+   "botGoldDiff": 1182,
+   "roleGoldDiff": {
+    "top": -372,
+    "jg": -1158,
+    "mid": -2769,
+    "bot": 1182
+   }
+  },
+  {
+   "min": 16,
+   "teamGoldDiff": -2595,
+   "gold": 6152,
+   "cs": 115,
+   "level": 9,
+   "currentGold": 542,
+   "laneGoldDiff": 1058,
+   "laneCsDiff": -1,
+   "laneXpDiff": -70,
+   "botGoldDiff": 1414,
+   "roleGoldDiff": {
+    "top": -154,
+    "jg": -905,
+    "mid": -2950,
+    "bot": 1414
+   }
+  },
+  {
+   "min": 17,
+   "teamGoldDiff": -5114,
+   "gold": 6536,
+   "cs": 127,
+   "level": 9,
+   "currentGold": 926,
+   "laneGoldDiff": 295,
+   "laneCsDiff": 10,
+   "laneXpDiff": -1001,
+   "botGoldDiff": 461,
+   "roleGoldDiff": {
+    "top": -697,
+    "jg": -1492,
+    "mid": -3386,
+    "bot": 461
+   }
+  },
+  {
+   "min": 18,
+   "teamGoldDiff": -5308,
+   "gold": 6789,
+   "cs": 134,
+   "level": 10,
+   "currentGold": 579,
+   "laneGoldDiff": 394,
+   "laneCsDiff": 15,
+   "laneXpDiff": -900,
+   "botGoldDiff": 546,
+   "roleGoldDiff": {
+    "top": -595,
+    "jg": -1578,
+    "mid": -3681,
+    "bot": 546
+   }
+  },
+  {
+   "min": 19,
+   "teamGoldDiff": -4942,
+   "gold": 7492,
+   "cs": 138,
+   "level": 10,
+   "currentGold": 1282,
+   "laneGoldDiff": 633,
+   "laneCsDiff": 7,
+   "laneXpDiff": -656,
+   "botGoldDiff": 807,
+   "roleGoldDiff": {
+    "top": -530,
+    "jg": -1770,
+    "mid": -3449,
+    "bot": 807
+   }
+  },
+  {
+   "min": 20,
+   "teamGoldDiff": -5259,
+   "gold": 7971,
+   "cs": 146,
+   "level": 11,
+   "currentGold": 311,
+   "laneGoldDiff": 688,
+   "laneCsDiff": 15,
+   "laneXpDiff": -371,
+   "botGoldDiff": 832,
+   "roleGoldDiff": {
+    "top": -444,
+    "jg": -1905,
+    "mid": -3742,
+    "bot": 832
+   }
+  },
+  {
+   "min": 21,
+   "teamGoldDiff": -6117,
+   "gold": 8575,
+   "cs": 161,
+   "level": 11,
+   "currentGold": 915,
+   "laneGoldDiff": 857,
+   "laneCsDiff": 23,
+   "laneXpDiff": -247,
+   "botGoldDiff": 966,
+   "roleGoldDiff": {
+    "top": -1376,
+    "jg": -1610,
+    "mid": -4097,
+    "bot": 966
+   }
+  },
+  {
+   "min": 22,
+   "teamGoldDiff": -6761,
+   "gold": 9053,
+   "cs": 169,
+   "level": 11,
+   "currentGold": 1393,
+   "laneGoldDiff": 664,
+   "laneCsDiff": 27,
+   "laneXpDiff": -626,
+   "botGoldDiff": 793,
+   "roleGoldDiff": {
+    "top": -1581,
+    "jg": -2135,
+    "mid": -3838,
+    "bot": 793
+   }
+  },
+  {
+   "min": 23,
+   "teamGoldDiff": -7436,
+   "gold": 9546,
+   "cs": 174,
+   "level": 12,
+   "currentGold": 586,
+   "laneGoldDiff": 754,
+   "laneCsDiff": 32,
+   "laneXpDiff": -590,
+   "botGoldDiff": 565,
+   "roleGoldDiff": {
+    "top": -1903,
+    "jg": -2243,
+    "mid": -3855,
+    "bot": 565
+   }
+  },
+  {
+   "min": 24,
+   "teamGoldDiff": -9975,
+   "gold": 9820,
+   "cs": 182,
+   "level": 12,
+   "currentGold": 860,
+   "laneGoldDiff": 645,
+   "laneCsDiff": 39,
+   "laneXpDiff": -1032,
+   "botGoldDiff": 168,
+   "roleGoldDiff": {
+    "top": -2449,
+    "jg": -3195,
+    "mid": -4499,
+    "bot": 168
+   }
+  },
+  {
+   "min": 25,
+   "teamGoldDiff": -8075,
+   "gold": 11069,
+   "cs": 190,
+   "level": 14,
+   "currentGold": 2110,
+   "laneGoldDiff": 1678,
+   "laneCsDiff": 44,
+   "laneXpDiff": 813,
+   "botGoldDiff": 1151,
+   "roleGoldDiff": {
+    "top": -2211,
+    "jg": -2848,
+    "mid": -4167,
+    "bot": 1151
+   }
+  }
+ ],
+ "levels": {
+  "2": {
+   "me": "1:42",
+   "opp": "1:56"
+  },
+  "3": {
+   "me": "2:38",
+   "opp": "3:18"
+  },
+  "6": {
+   "me": "8:20",
+   "opp": "7:28"
+  },
+  "11": {
+   "me": "19:26",
+   "opp": "18:31"
+  }
+ },
+ "deaths": [
+  {
+   "t": "2:57",
+   "tMs": 177089,
+   "zone": "바텀 라인",
+   "killer": "리 신(적)",
+   "assists": [],
+   "alliesNear": [
+    "룰루(아군)"
+   ],
+   "enemiesNear": [
+    "리 신(적)",
+    "밀리오(적)"
+   ],
+   "roams": [
+    {
+     "who": "리 신(적)",
+     "role": "정글",
+     "minuteMark": "2:00",
+     "wasAt": "상대 위쪽 정글",
+     "distance": 11885
+    }
+   ],
+   "damage": [
+    [
+     "리 신(적)",
+     113
+    ]
+   ],
+   "topSpells": [
+    [
+     "leesinqone",
+     84
+    ],
+    [
+     "기본 공격",
+     29
+    ]
+   ],
+   "approxGold": 770,
+   "shutdownGiven": 0,
+   "fight": {
+    "start": "2:38",
+    "end": "2:57",
+    "weKilled": 2,
+    "weLost": 1,
+    "size": 3
+   },
+   "lostAfter": [],
+   "teamGoldDiff": -2,
+   "live": {
+    "gold": 790,
+    "hpFlow": [
+     {
+      "t": 167.5,
+      "hp": 10
+     },
+     {
+      "t": 168.6,
+      "hp": 10
+     },
+     {
+      "t": 169.6,
+      "hp": 10
+     },
+     {
+      "t": 170.7,
+      "hp": 10
+     },
+     {
+      "t": 171.7,
+      "hp": 11
+     },
+     {
+      "t": 172.8,
+      "hp": 11
+     },
+     {
+      "t": 173.8,
+      "hp": 11
+     },
+     {
+      "t": 174.9,
+      "hp": 11
+     },
+     {
+      "t": 175.9,
+      "hp": 11
+     },
+     {
+      "t": 177.0,
+      "hp": 11
+     }
+    ],
+    "spells": [
+     {
+      "key": "SummonerBarrier",
+      "state": "cooldown",
+      "age": 0.34,
+      "verdict": "already_down",
+      "afterDeath": "cooldown"
+     },
+     {
+      "key": "SummonerFlash",
+      "state": "cooldown",
+      "age": 0.34,
+      "verdict": "already_down",
+      "afterDeath": "cooldown"
+     }
+    ]
+   },
+   "minimap": {
+    "recorded": true,
+    "enemies": [
+     {
+      "name": "리 신(적)",
+      "killer": true,
+      "seenFor": 4.3,
+      "lastSeenAgo": 0,
+      "status": "seen"
+     }
+    ],
+    "enemyJungle": {
+     "name": "리 신(적)",
+     "inKill": true,
+     "lastSeenAgo": 0.1,
+     "lastSeenZone": "아래쪽 강가(드래곤 쪽)"
+    },
+    "fog": {
+     "share": 0.72,
+     "trusted": false
+    }
+   }
+  },
+  {
+   "t": "16:53",
+   "tMs": 1013615,
+   "zone": "아래쪽 강가(드래곤 쪽)",
+   "killer": "나르(적)",
+   "assists": [
+    "코그모(적)",
+    "밀리오(적)"
+   ],
+   "alliesNear": [
+    "크산테(아군)",
+    "룰루(아군)"
+   ],
+   "enemiesNear": [
+    "나르(적)",
+    "코그모(적)"
+   ],
+   "roams": [
+    {
+     "who": "나르(적)",
+     "role": "탑",
+     "minuteMark": "16:00",
+     "wasAt": "탑 라인",
+     "distance": 13708
+    }
+   ],
+   "damage": [
+    [
+     "나르(적)",
+     1277
+    ],
+    [
+     "코그모(적)",
+     114
+    ],
+    [
+     "밀리오(적)",
+     38
+    ]
+   ],
+   "topSpells": [
+    [
+     "gnarr",
+     362
+    ],
+    [
+     "gnarbigw",
+     228
+    ],
+    [
+     "gnarbasicattack2",
+     217
+    ]
+   ],
+   "approxGold": 880,
+   "shutdownGiven": 0,
+   "fight": {
+    "start": "16:46",
+    "end": "16:58",
+    "weKilled": 2,
+    "weLost": 3,
+    "size": 5
+   },
+   "lostAfter": [
+    "17:11 전령"
+   ],
+   "teamGoldDiff": -2595,
+   "live": {
+    "gold": 912,
+    "hpFlow": [
+     {
+      "t": 1004.7,
+      "hp": 89
+     },
+     {
+      "t": 1005.7,
+      "hp": 89
+     },
+     {
+      "t": 1006.7,
+      "hp": 89
+     },
+     {
+      "t": 1007.7,
+      "hp": 82
+     },
+     {
+      "t": 1008.8,
+      "hp": 74
+     },
+     {
+      "t": 1009.8,
+      "hp": 57
+     },
+     {
+      "t": 1010.9,
+      "hp": 49
+     },
+     {
+      "t": 1011.9,
+      "hp": 33
+     },
+     {
+      "t": 1013.0,
+      "hp": 7
+     }
+    ],
+    "spells": [
+     {
+      "key": "SummonerBarrier",
+      "state": "cooldown",
+      "age": 0.17,
+      "verdict": "used_before",
+      "afterDeath": "cooldown"
+     },
+     {
+      "key": "SummonerFlash",
+      "state": "cooldown",
+      "age": 0.17,
+      "verdict": "used_before",
+      "afterDeath": "cooldown"
+     }
+    ]
+   },
+   "minimap": {
+    "recorded": true,
+    "enemies": [
+     {
+      "name": "나르(적)",
+      "killer": true,
+      "seenFor": 0,
+      "lastSeenAgo": 3.8,
+      "status": "unknown",
+      "why": "근처에 누구인지 못 정한 상대 아이콘이 있었음"
+     },
+     {
+      "name": "코그모(적)",
+      "killer": false,
+      "seenFor": 11.1,
+      "lastSeenAgo": 0,
+      "status": "seen"
+     },
+     {
+      "name": "밀리오(적)",
+      "killer": false,
+      "seenFor": 0,
+      "lastSeenAgo": 6.9,
+      "status": "unknown",
+      "why": "근처에 누구인지 못 정한 상대 아이콘이 있었음"
+     }
+    ],
+    "enemyJungle": {
+     "name": "리 신(적)",
+     "inKill": false,
+     "lastSeenAgo": 45.3,
+     "lastSeenZone": "탑 라인"
+    },
+    "fog": {
+     "share": 0.89,
+     "trusted": false
+    }
+   }
+  },
+  {
+   "t": "22:04",
+   "tMs": 1324715,
+   "zone": "우리 본진",
+   "killer": "리 신(적)",
+   "assists": [
+    "코그모(적)",
+    "밀리오(적)"
+   ],
+   "alliesNear": [],
+   "enemiesNear": [
+    "리 신(적)"
+   ],
+   "roams": [
+    {
+     "who": "리 신(적)",
+     "role": "정글",
+     "minuteMark": "22:00",
+     "wasAt": "미드 라인",
+     "distance": 2350
+    }
+   ],
+   "damage": [
+    [
+     "리 신(적)",
+     1173
+    ],
+    [
+     "코그모(적)",
+     412
+    ],
+    [
+     "밀리오(적)",
+     215
+    ]
+   ],
+   "topSpells": [
+    [
+     "leesinbasicattack",
+     393
+    ],
+    [
+     "leesinqtwo",
+     291
+    ],
+    [
+     "기본 공격",
+     197
+    ]
+   ],
+   "approxGold": 1430,
+   "shutdownGiven": 0,
+   "fight": {
+    "start": "21:46",
+    "end": "22:36",
+    "weKilled": 2,
+    "weLost": 5,
+    "size": 7
+   },
+   "lostAfter": [
+    "22:34 미드 3차 포탑",
+    "23:09 미드 억제기"
+   ],
+   "teamGoldDiff": -6761,
+   "live": {
+    "gold": 1401,
+    "hpFlow": [
+     {
+      "t": 1315.6,
+      "hp": 100
+     },
+     {
+      "t": 1316.7,
+      "hp": 89
+     },
+     {
+      "t": 1317.7,
+      "hp": 90
+     },
+     {
+      "t": 1318.7,
+      "hp": 90
+     },
+     {
+      "t": 1319.8,
+      "hp": 85
+     },
+     {
+      "t": 1320.8,
+      "hp": 73
+     },
+     {
+      "t": 1321.9,
+      "hp": 54
+     },
+     {
+      "t": 1322.9,
+      "hp": 54
+     },
+     {
+      "t": 1324.0,
+      "hp": 15
+     }
+    ],
+    "spells": [
+     {
+      "key": "SummonerBarrier",
+      "state": "cooldown",
+      "age": -0.04,
+      "verdict": "used_before",
+      "afterDeath": "cooldown"
+     },
+     {
+      "key": "SummonerFlash",
+      "state": "cooldown",
+      "age": -0.04,
+      "verdict": "used_before",
+      "afterDeath": "cooldown"
+     }
+    ]
+   },
+   "minimap": {
+    "recorded": true,
+    "enemies": [
+     {
+      "name": "리 신(적)",
+      "killer": true,
+      "seenFor": 1.8,
+      "lastSeenAgo": 0,
+      "status": "seen"
+     },
+     {
+      "name": "코그모(적)",
+      "killer": false,
+      "seenFor": 0,
+      "lastSeenAgo": 3.9,
+      "status": "unknown",
+      "why": "근처에 누구인지 못 정한 상대 아이콘이 있었음"
+     },
+     {
+      "name": "밀리오(적)",
+      "killer": false,
+      "seenFor": 16.4,
+      "lastSeenAgo": 0,
+      "status": "seen"
+     }
+    ],
+    "enemyJungle": {
+     "name": "리 신(적)",
+     "inKill": true,
+     "lastSeenAgo": 0.7,
+     "lastSeenZone": "미드 라인"
+    },
+    "fog": {
+     "share": 0.65,
+     "trusted": false
+    }
+   }
+  }
+ ],
+ "minimap": {
+  "available": true,
+  "fitPoints": 109,
+  "fitErrMedian": 58,
+  "unitsPerPx": 41.9,
+  "iconSize": 18,
+  "msAvg": 103,
+  "droppedDetections": 156
+ },
+ "myKills": [
+  {
+   "t": "14:00",
+   "victim": "리 신(적)",
+   "zone": "바텀 라인",
+   "withAllies": [
+    "룰루(아군)"
+   ],
+   "solo": false
+  },
+  {
+   "t": "18:57",
+   "victim": "코그모(적)",
+   "zone": "미드 라인",
+   "withAllies": [
+    "자크(아군)",
+    "룰루(아군)"
+   ],
+   "solo": false
+  },
+  {
+   "t": "24:05",
+   "victim": "레넥톤(적)",
+   "zone": "우리 본진",
+   "withAllies": [],
+   "solo": true
+  }
+ ],
+ "objectives": [
+  {
+   "t": "6:49",
+   "name": "바람 드래곤",
+   "ours": false,
+   "iWasDead": false,
+   "myDistance30sBefore": 2939
+  },
+  {
+   "t": "8:34",
+   "name": "공허 유충",
+   "ours": true,
+   "iWasDead": false,
+   "myDistance30sBefore": null
+  },
+  {
+   "t": "8:41",
+   "name": "공허 유충",
+   "ours": false,
+   "iWasDead": false,
+   "myDistance30sBefore": null
+  },
+  {
+   "t": "8:45",
+   "name": "공허 유충",
+   "ours": true,
+   "iWasDead": false,
+   "myDistance30sBefore": null
+  },
+  {
+   "t": "13:43",
+   "name": "마법공학 드래곤",
+   "ours": false,
+   "iWasDead": false,
+   "myDistance30sBefore": 1487
+  },
+  {
+   "t": "17:11",
+   "name": "전령",
+   "ours": false,
+   "iWasDead": true,
+   "myDistance30sBefore": null
+  },
+  {
+   "t": "20:06",
+   "name": "대지 드래곤",
+   "ours": false,
+   "iWasDead": false,
+   "myDistance30sBefore": 3030
+  }
+ ],
+ "buildings": [
+  {
+   "t": "12:01",
+   "name": "미드 1차 포탑",
+   "ours": false
+  },
+  {
+   "t": "16:43",
+   "name": "탑 1차 포탑",
+   "ours": false
+  },
+  {
+   "t": "18:43",
+   "name": "미드 2차 포탑",
+   "ours": false
+  },
+  {
+   "t": "20:19",
+   "name": "탑 2차 포탑",
+   "ours": false
+  },
+  {
+   "t": "21:04",
+   "name": "바텀 1차 포탑",
+   "ours": false
+  },
+  {
+   "t": "21:35",
+   "name": "미드 1차 포탑",
+   "ours": true
+  },
+  {
+   "t": "22:34",
+   "name": "미드 3차 포탑",
+   "ours": false
+  },
+  {
+   "t": "23:09",
+   "name": "미드 억제기",
+   "ours": false
+  },
+  {
+   "t": "23:58",
+   "name": "미드 쌍둥이 포탑",
+   "ours": false
+  },
+  {
+   "t": "24:01",
+   "name": "미드 쌍둥이 포탑",
+   "ours": false
+  }
+ ],
+ "fights": [
+  {
+   "start": "2:38",
+   "kills": "2:1",
+   "iWasIn": true,
+   "iDied": true,
+   "zone": "바텀 라인",
+   "teamGoldDiffBefore": -2
+  },
+  {
+   "start": "6:32",
+   "kills": "1:1",
+   "iWasIn": false,
+   "iDied": false,
+   "zone": "미드 라인",
+   "teamGoldDiffBefore": 47
+  },
+  {
+   "start": "8:02",
+   "kills": "1:1",
+   "iWasIn": false,
+   "iDied": false,
+   "zone": "위쪽 강가(바론 쪽)",
+   "teamGoldDiffBefore": -23
+  },
+  {
+   "start": "10:03",
+   "kills": "0:2",
+   "iWasIn": false,
+   "iDied": false,
+   "zone": "미드 라인",
+   "teamGoldDiffBefore": 245
+  },
+  {
+   "start": "12:12",
+   "kills": "1:1",
+   "iWasIn": false,
+   "iDied": false,
+   "zone": "바텀 라인",
+   "teamGoldDiffBefore": -1550
+  },
+  {
+   "start": "13:58",
+   "kills": "2:3",
+   "iWasIn": true,
+   "iDied": false,
+   "zone": "탑 라인",
+   "teamGoldDiffBefore": -2050
+  },
+  {
+   "start": "16:10",
+   "kills": "0:2",
+   "iWasIn": false,
+   "iDied": false,
+   "zone": "탑 라인",
+   "teamGoldDiffBefore": -2595
+  },
+  {
+   "start": "16:46",
+   "kills": "2:3",
+   "iWasIn": true,
+   "iDied": true,
+   "zone": "바텀 라인",
+   "teamGoldDiffBefore": -2595
+  },
+  {
+   "start": "19:58",
+   "kills": "0:2",
+   "iWasIn": false,
+   "iDied": false,
+   "zone": "아래쪽 강가(드래곤 쪽)",
+   "teamGoldDiffBefore": -4942
+  },
+  {
+   "start": "20:39",
+   "kills": "1:1",
+   "iWasIn": true,
+   "iDied": false,
+   "zone": "바텀 라인",
+   "teamGoldDiffBefore": -5259
+  },
+  {
+   "start": "21:46",
+   "kills": "2:5",
+   "iWasIn": true,
+   "iDied": true,
+   "zone": "미드 라인",
+   "teamGoldDiffBefore": -6117
+  },
+  {
+   "start": "23:21",
+   "kills": "2:4",
+   "iWasIn": true,
+   "iDied": false,
+   "zone": "미드 라인",
+   "teamGoldDiffBefore": -7436
+  }
+ ],
+ "items": {
+  "me": [
+   {
+    "t": "11:50",
+    "item": "마법광학 장치 C44",
+    "gold": 2800
+   },
+   {
+    "t": "14:42",
+    "item": "광전사의 군화",
+    "gold": 1100
+   },
+   {
+    "t": "19:40",
+    "item": "루난의 허리케인",
+    "gold": 2650
+   }
+  ],
+  "opp": [
+   {
+    "t": "12:29",
+    "item": "광전사의 군화",
+    "gold": 1100
+   },
+   {
+    "t": "14:56",
+    "item": "구인수의 격노검",
+    "gold": 3000
+   },
+   {
+    "t": "20:56",
+    "item": "나보리 명멸검",
+    "gold": 2650
+   }
+  ],
+  "final": [
+   "도란의 활",
+   "민첩성의 망토",
+   "B.F. 대검",
+   "루난의 허리케인",
+   "마법광학 장치 C44",
+   "망원형 개조"
+  ]
+ },
+ "bankedGold": [
+  {
+   "min": 25,
+   "currentGold": 2110
+  }
+ ],
+ "runes": {
+  "primary": "정밀",
+  "secondary": "영감",
+  "picks": [
+   {
+    "rune": "치명적 속도",
+    "vars": [
+     494,
+     494,
+     0
+    ]
+   },
+   {
+    "rune": "침착",
+    "vars": [
+     960,
+     0,
+     0
+    ]
+   },
+   {
+    "rune": "전설: 핏빛 길",
+    "vars": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "rune": "체력차 극복",
+    "vars": [
+     1963,
+     0,
+     0
+    ]
+   },
+   {
+    "rune": "삼중 물약",
+    "vars": [
+     3,
+     0,
+     0
+    ]
+   },
+   {
+    "rune": "환급",
+    "vars": [
+     408,
+     0,
+     0
+    ]
+   }
+  ],
+  "shards": [
+   "공격 속도",
+   "적응형 능력치",
+   "체력"
+  ]
+ },
+ "spells": [
+  {
+   "name": "방어막",
+   "casts": 3
+  },
+  {
+   "name": "점멸",
+   "casts": 4
+  }
+ ],
+ "skills": {
+  "casts": [
+   274,
+   64,
+   13,
+   7
+  ],
+  "immobilizations": 8,
+  "skillshotsHit": 39,
+  "skillshotsDodged": 33
+ },
+ "pings": {
+  "onMyWayPings": 1,
+  "enemyMissingPings": 6,
+  "getBackPings": 7,
+  "assistMePings": 4,
+  "allInPings": 0,
+  "pushPings": 0,
+  "needVisionPings": 0,
+  "enemyVisionPings": 7,
+  "holdPings": 0,
+  "dangerPings": 0,
+  "retreatPings": 1,
+  "visionClearedPings": 0,
+  "basicPings": 0,
+  "commandPings": 0
+ },
+ "wardTimeline": {
+  "0": 1,
+  "5": 3,
+  "10": 1,
+  "15": 2,
+  "20": 1
+ },
+ "lane": {
+  "supportAtBot": {
+   "2": true,
+   "3": true,
+   "4": true,
+   "5": true,
+   "6": true,
+   "7": false,
+   "8": true,
+   "9": true,
+   "10": true,
+   "11": true,
+   "12": false,
+   "13": true,
+   "14": true
+  },
+  "supportBotShare": null,
+  "supportShareMin": 0.5,
+  "csWithSupport": {
+   "me": 61,
+   "opp": 62
+  },
+  "csWithoutSupport": {
+   "me": 24,
+   "opp": 29
+  },
+  "supportAwayRanges": [
+   "6~8분",
+   "11~13분"
+  ],
+  "botAdcKills": {
+   "opp": 2,
+   "me": 1,
+   "oppDeaths": [
+    {
+     "t": "2:38",
+     "killer": "룰루(아군)"
+    },
+    {
+     "t": "12:12",
+     "killer": "자크(아군)"
+    }
+   ],
+   "myDeaths": [
+    {
+     "t": "2:57",
+     "killer": "리 신(적)"
+    }
+   ]
+  }
+ },
+ "positionSource": "minute",
+ "benchmark": {
+  "available": true,
+  "games": 101,
+  "patches": [
+   "16.22"
+  ],
+  "tiers": [
+   "EMERALD",
+   "DIAMOND"
+  ],
+  "samePatch": false,
+  "metrics": [
+   {
+    "key": "cs10",
+    "label": "10분 CS",
+    "mine": 65,
+    "median": 77.0,
+    "p25": 67.0,
+    "p75": 84.0,
+    "n": 101,
+    "vsMedian": -12.0,
+    "band": "하위 25%",
+    "lowerIsBetter": false,
+    "dir": 1,
+    "pct": 21
+   },
+   {
+    "key": "gold10",
+    "label": "10분 골드",
+    "mine": 3124,
+    "median": 3758.0,
+    "p25": 3298.0,
+    "p75": 4227.0,
+    "n": 101,
+    "vsMedian": -634.0,
+    "band": "하위 25%",
+    "lowerIsBetter": false,
+    "dir": 1,
+    "pct": 16
+   },
+   {
+    "key": "xp10",
+    "label": "10분 경험치",
+    "mine": 2999,
+    "median": 3450.0,
+    "p25": 3128.0,
+    "p75": 3662.0,
+    "n": 101,
+    "vsMedian": -451.0,
+    "band": "하위 25%",
+    "lowerIsBetter": false,
+    "dir": 1,
+    "pct": 17
+   },
+   {
+    "key": "cs15",
+    "label": "15분 CS",
+    "mine": 101,
+    "median": 116.0,
+    "p25": 102.0,
+    "p75": 127.0,
+    "n": 101,
+    "vsMedian": -15.0,
+    "band": "하위 25%",
+    "lowerIsBetter": false,
+    "dir": 1,
+    "pct": 23
+   },
+   {
+    "key": "gold15",
+    "label": "15분 골드",
+    "mine": 5672,
+    "median": 6210.0,
+    "p25": 5507.0,
+    "p75": 7347.0,
+    "n": 101,
+    "vsMedian": -538.0,
+    "band": "중간 50%",
+    "lowerIsBetter": false,
+    "dir": 1,
+    "pct": 28
+   },
+   {
+    "key": "xp15",
+    "label": "15분 경험치",
+    "mine": 4936,
+    "median": 5420.0,
+    "p25": 4952.0,
+    "p75": 5985.0,
+    "n": 101,
+    "vsMedian": -484.0,
+    "band": "하위 25%",
+    "lowerIsBetter": false,
+    "dir": 1,
+    "pct": 24
+   },
+   {
+    "key": "goldDiff15",
+    "label": "15분 맞라인 골드 차이",
+    "mine": 912,
+    "median": -230.0,
+    "p25": -1850.0,
+    "p75": 1123.0,
+    "n": 101,
+    "vsMedian": 1142.0,
+    "band": "중간 50%",
+    "lowerIsBetter": false,
+    "dir": 1,
+    "pct": 71
+   },
+   {
+    "key": "csDiff15",
+    "label": "15분 맞라인 CS 차이",
+    "mine": -6,
+    "median": -3.0,
+    "p25": -28.0,
+    "p75": 7.0,
+    "n": 101,
+    "vsMedian": -3.0,
+    "band": "중간 50%",
+    "lowerIsBetter": false,
+    "dir": 1,
+    "pct": 48
+   },
+   {
+    "key": "dmg15",
+    "label": "15분까지 챔피언 피해",
+    "mine": 6919,
+    "median": 6843.0,
+    "p25": 5106.0,
+    "p75": 9128.0,
+    "n": 101,
+    "vsMedian": 76.0,
+    "band": "중간 50%",
+    "lowerIsBetter": false,
+    "dir": 1,
+    "pct": 53
+   },
+   {
+    "key": "dpm",
+    "label": "분당 챔피언 피해",
+    "mine": 879.3,
+    "median": 773.9,
+    "p25": 526.9,
+    "p75": 1146.6,
+    "n": 101,
+    "vsMedian": 105.4,
+    "band": "중간 50%",
+    "lowerIsBetter": false,
+    "dir": 1,
+    "pct": 57
+   },
+   {
+    "key": "vspm",
+    "label": "분당 시야 점수",
+    "mine": 0.703,
+    "median": 0.69,
+    "p25": 0.56,
+    "p75": 0.86,
+    "n": 101,
+    "vsMedian": 0.01,
+    "band": "중간 50%",
+    "lowerIsBetter": false,
+    "dir": 1,
+    "pct": 53
+   },
+   {
+    "key": "core1Time",
+    "label": "첫 코어 완성",
+    "mine": 710,
+    "median": 698.0,
+    "p25": 612.0,
+    "p75": 786.0,
+    "n": 99,
+    "vsMedian": 12.0,
+    "band": "중간 50%",
+    "lowerIsBetter": true,
+    "dir": -1,
+    "pct": 46
+   },
+   {
+    "key": "core2Time",
+    "label": "두 번째 코어 완성",
+    "mine": 1180,
+    "median": 1035.0,
+    "p25": 943.0,
+    "p75": 1150.0,
+    "n": 93,
+    "vsMedian": 145.0,
+    "band": "하위 25%",
+    "lowerIsBetter": true,
+    "dir": -1,
+    "pct": 20
+   }
+  ],
+  "missing": [
+   "xpDiff15",
+   "gpm",
+   "kp",
+   "deaths",
+   "d14",
+   "solo",
+   "takenPm",
+   "ccTime",
+   "wardsPm",
+   "wardsKilledPm",
+   "ctrl",
+   "ward1",
+   "wards14",
+   "plates",
+   "botPlates",
+   "back1",
+   "back1Gold"
+  ],
+  "build": {
+   "mine": "마법광학 장치 C44 → 루난의 허리케인",
+   "rank": 1,
+   "top": [
+    {
+     "name": "마법광학 장치 C44 → 루난의 허리케인",
+     "share": 50.5,
+     "winRate": 62.7,
+     "n": 51
+    },
+    {
+     "name": "마법광학 장치 C44 → 유령 무희",
+     "share": 14.9,
+     "winRate": 40.0,
+     "n": 15
+    },
+    {
+     "name": "윤 탈 야생화살 → 루난의 허리케인",
+     "share": 9.9,
+     "winRate": 70.0,
+     "n": 10
+    }
+   ]
+  },
+  "keystone": {
+   "rank": 1,
+   "top": [
+    {
+     "name": "치명적 속도 + 영감",
+     "share": 82.2,
+     "n": 83,
+     "winRate": 57.8
+    },
+    {
+     "name": "치명적 속도 + 마법",
+     "share": 14.9,
+     "n": 15,
+     "winRate": 53.3
+    }
+   ]
+  },
+  "slots": [
+   {
+    "mine": {
+     "name": "마법광학 장치 C44",
+     "id": 2523,
+     "time": 710
+    },
+    "rank": 1,
+    "top": [
+     {
+      "name": "마법광학 장치 C44",
+      "id": 2523,
+      "share": 71.3,
+      "winRate": 54.2,
+      "n": 72,
+      "time": 700.5
+     },
+     {
+      "name": "윤 탈 야생화살",
+      "id": 3032,
+      "share": 14.9,
+      "winRate": 80.0,
+      "n": 15,
+      "time": 664.0
+     }
+    ]
+   },
+   {
+    "mine": {
+     "name": "루난의 허리케인",
+     "id": 3085,
+     "time": 1180
+    },
+    "rank": 1,
+    "top": [
+     {
+      "name": "루난의 허리케인",
+      "id": 3085,
+      "share": 65.3,
+      "winRate": 60.6,
+      "n": 66,
+      "time": 1034.0
+     },
+     {
+      "name": "유령 무희",
+      "id": 3046,
+      "share": 20.8,
+      "winRate": 47.6,
+      "n": 21,
+      "time": 1054.0
+     }
+    ]
+   },
+   {
+    "mine": null,
+    "rank": null,
+    "top": [
+     {
+      "name": "무한의 대검",
+      "id": 3031,
+      "share": 53.5,
+      "winRate": 66.7,
+      "n": 54,
+      "time": 1388.5
+     },
+     {
+      "name": "도미닉 경의 인사",
+      "id": 3036,
+      "share": 11.9,
+      "winRate": 58.3,
+      "n": 12,
+      "time": 1417.5
+     }
+    ]
+   }
+  ],
+  "spells": {
+   "rank": 1,
+   "top": [
+    {
+     "name": "점멸 + 방어막",
+     "share": 55.4,
+     "winRate": 51.8,
+     "n": 56
+    },
+    {
+     "name": "정화 + 점멸",
+     "share": 16.8,
+     "winRate": 47.1,
+     "n": 17
+    },
+    {
+     "name": "탈진 + 점멸",
+     "share": 16.8,
+     "winRate": 76.5,
+     "n": 17
+    }
+   ]
+  },
+  "lengthWin": [
+   {
+    "from": 0,
+    "to": 25,
+    "n": 34,
+    "winRate": 52.9,
+    "here": true
+   },
+   {
+    "from": 25,
+    "to": 30,
+    "n": 33,
+    "winRate": 57.6,
+    "here": false
+   },
+   {
+    "from": 30,
+    "to": 35,
+    "n": 22,
+    "winRate": 63.6,
+    "here": false
+   },
+   {
+    "from": 35,
+    "to": 99,
+    "n": 12,
+    "winRate": 41.7,
+    "here": false
+   }
+  ],
+  "objectives": {},
+  "support": {
+   "mineAtBotShare": 0.67,
+   "medianAtBotShare": 0.5,
+   "mineCsPerMinWith": 7.62,
+   "medianCsPerMinWith": 7.85,
+   "mineCsPerMinWithout": 6.0,
+   "medianCsPerMinWithout": 7.82
+  }
+ }
+}
